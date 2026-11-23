@@ -4232,6 +4232,18 @@
     "description": "Create or update a named egress policy in a sandbox group"
   },
   {
+    "action": "Microsoft.App/sandboxGroups/ingressLabels/delete",
+    "description": "Delete an ingress label in a sandbox group"
+  },
+  {
+    "action": "Microsoft.App/sandboxGroups/ingressLabels/read",
+    "description": "Get an ingress label in a sandbox group"
+  },
+  {
+    "action": "Microsoft.App/sandboxGroups/ingressLabels/write",
+    "description": "Create or update an ingress label in a sandbox group"
+  },
+  {
     "action": "Microsoft.App/sandboxGroups/read",
     "description": "Get a sandbox group resource"
   },
@@ -4433,7 +4445,7 @@
   },
   {
     "action": "Microsoft.App/sandboxGroups/volumes/write",
-    "description": "Create a new volume in a sandbox group"
+    "description": "Create a backup of a volume in a sandbox group"
   },
   {
     "action": "Microsoft.App/sandboxGroups/write",
@@ -7040,8 +7052,8 @@
     "description": "Deletes an Azure Automation source control"
   },
   {
-    "action": "Microsoft.Automation/automationAccounts/sourceControls/listKeys/write",
-    "description": "Creates or updates an Azure Automation source control"
+    "action": "Microsoft.Automation/automationAccounts/sourceControls/listKeys/action",
+    "description": "Gets the security token for an Azure Automation source control"
   },
   {
     "action": "Microsoft.Automation/automationAccounts/sourceControls/read",
@@ -8984,8 +8996,36 @@
     "description": "Updates the connection resource."
   },
   {
+    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/delete",
+    "description": "Deletes the MessagingTransferFlow resource."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/disableTransfer/action",
+    "description": "Stops data transfer through the specified messaging transfer flow."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/enableTransfer/action",
+    "description": "Starts (or resumes) data transfer through the specified messaging transfer flow. The transfer flow must be approved and linked."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/linkRemoteFlow/action",
+    "description": "Pairs this messaging transfer flow with the messaging transfer flow identified by its remoteTransferFlowResourceId on the other side of the pipeline. Once both sides are linked and approved, data can be transferred between them."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/read",
+    "description": "Gets the MessagingTransferFlow resource."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/write",
+    "description": "Updates the MessagingTransferFlow resource."
+  },
+  {
     "action": "Microsoft.AzureDataTransfer/pipelines/approveConnection/action",
     "description": "Approves a pending connection request associated with the specified Pipeline."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/pipelines/approveTransferFlow/action",
+    "description": "Approves pending flow request(s) associated with the specified Pipeline."
   },
   {
     "action": "Microsoft.AzureDataTransfer/pipelines/connections/flows/list/action",
@@ -9024,6 +9064,10 @@
     "description": "Lists the schemas associated with a specific connection in the Pipeline. This operation has reached end of life support starting version 2025-05-30-preview. For schema support please create and use a FlowProfile resource."
   },
   {
+    "action": "Microsoft.AzureDataTransfer/pipelines/listTransferFlows/action",
+    "description": "Lists the storage and messaging transfer flows that use the specified Pipeline, across all subscriptions and tenants that use it. This is the pipeline approver view; it differs from the subscription and resource group list operations, which only return the caller's own transfer flows. Results do not cross clouds; the remote side of each flow is referenced only through remoteTransferFlowResourceId."
+  },
+  {
     "action": "Microsoft.AzureDataTransfer/pipelines/quarantine/object/download/action",
     "description": "Download a quarantined object for inspection."
   },
@@ -9056,8 +9100,36 @@
     "description": "Rejects a pending connection request associated with the specified Pipeline."
   },
   {
+    "action": "Microsoft.AzureDataTransfer/pipelines/rejectTransferFlow/action",
+    "description": "Rejects pending flow request(s) associated with the specified Pipeline."
+  },
+  {
     "action": "Microsoft.AzureDataTransfer/pipelines/write",
     "description": "Applies partial updates to an existing Pipeline resource. This operation supports patch semantics and returns the updated Pipeline."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/delete",
+    "description": "Deletes the storage transfer flow resource."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/disableTransfer/action",
+    "description": "Stops data transfer through the specified storage transfer flow."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/enableTransfer/action",
+    "description": "Starts (or resumes) data transfer through the specified storage transfer flow. The transfer flow must be approved and linked."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/linkRemoteFlow/action",
+    "description": "Pairs this storage transfer flow with the storage transfer flow identified by its remoteTransferFlowResourceId on the other side of the pipeline. Once both sides are linked and approved, data can be transferred between them."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/read",
+    "description": "Gets StorageTransferFlow resource."
+  },
+  {
+    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/write",
+    "description": "Updates the StorageTransferFlow resource."
   },
   {
     "action": "Microsoft.AzureFleet/fleets/delete",
@@ -10520,6 +10592,18 @@
     "description": "Read operation"
   },
   {
+    "action": "Microsoft.BareMetal/capacityLeases/delete",
+    "description": "Delete operation"
+  },
+  {
+    "action": "Microsoft.BareMetal/capacityLeases/read",
+    "description": "Read operation"
+  },
+  {
+    "action": "Microsoft.BareMetal/capacityLeases/write",
+    "description": "Write operation"
+  },
+  {
     "action": "Microsoft.BareMetal/consoleConnections/delete",
     "description": "Delete operation"
   },
@@ -10541,6 +10625,18 @@
   },
   {
     "action": "Microsoft.BareMetal/crayServers/write",
+    "description": "Write operation"
+  },
+  {
+    "action": "Microsoft.BareMetal/hostLeases/delete",
+    "description": "Delete operation"
+  },
+  {
+    "action": "Microsoft.BareMetal/hostLeases/read",
+    "description": "Read operation"
+  },
+  {
+    "action": "Microsoft.BareMetal/hostLeases/write",
     "description": "Write operation"
   },
   {
@@ -18004,6 +18100,10 @@
     "description": "Creates a reranked response for the provided input."
   },
   {
+    "action": "Microsoft.CognitiveServices/accounts/MAI/responses/action",
+    "description": "Creates a model response for the provided input."
+  },
+  {
     "action": "Microsoft.CognitiveServices/accounts/MaaS/chat/completions/action",
     "description": "Creates a model response for the given chat conversation."
   },
@@ -18688,6 +18788,10 @@
     "description": "Create and cancel Data-generations."
   },
   {
+    "action": "Microsoft.CognitiveServices/accounts/OpenAI/decisions/write",
+    "description": "Create a decision."
+  },
+  {
     "action": "Microsoft.CognitiveServices/accounts/OpenAI/deployments/audio/action",
     "description": "Return the transcript or translation for a given audio file."
   },
@@ -19162,6 +19266,10 @@
   {
     "action": "Microsoft.CognitiveServices/accounts/QnAMaker/root/action",
     "description": "QnA Maker"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/SpeechServices/duplex/live/sessions/action",
+    "description": "Create a Duplex live session over WebSocket."
   },
   {
     "action": "Microsoft.CognitiveServices/accounts/SpeechServices/issuetoken/action",
@@ -21700,54 +21808,6 @@
     "description": "Creates a new virtual machine or updates an existing virtual machine"
   },
   {
-    "action": "Microsoft.Compute/workloadSpaces/capabilities/delete",
-    "description": "Disables and deletes the capability"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/capabilities/read",
-    "description": "Get the properties of a capability in a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/capabilities/write",
-    "description": "Creates a new capability or updates an existing capability in a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/delete",
-    "description": "Deletes the workload space and its owned resources"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/read",
-    "description": "Get the properties of a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/delete",
-    "description": "Deletes the runtime binding without deleting customer-owned referenced resources"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/read",
-    "description": "Get the properties of a runtime binding in a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/write",
-    "description": "Creates a new runtime binding or updates an existing runtime binding in a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/delete",
-    "description": "Deletes the runtime link without deleting its runtime bindings"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/read",
-    "description": "Get the properties of a runtime link in a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/write",
-    "description": "Creates a new runtime link or updates an existing runtime link in a workload space"
-  },
-  {
-    "action": "Microsoft.Compute/workloadSpaces/write",
-    "description": "Creates a new workload space or updates an existing workload space"
-  },
-  {
     "action": "Microsoft.ComputeSchedule/associatedOccurrences/read",
     "description": "List OccurrenceExtensionResource resources by parent"
   },
@@ -21878,6 +21938,10 @@
   {
     "action": "Microsoft.ComputeSchedule/scheduledActions/write",
     "description": "Update a ScheduledAction"
+  },
+  {
+    "action": "Microsoft.ConfidentialLedger/ledgers/backup/action",
+    "description": "Copies the ledger's files to an Azure Files share that the caller provides"
   },
   {
     "action": "Microsoft.ConfidentialLedger/ledgers/delete",
@@ -25620,10 +25684,6 @@
     "description": "List fleet credentials"
   },
   {
-    "action": "Microsoft.ContainerService/fleets/listMemberCredentials/action",
-    "description": "List fleet member credentials"
-  },
-  {
     "action": "Microsoft.ContainerService/fleets/livez/autoregister-completion/read",
     "description": "Reads autoregister-completion"
   },
@@ -25706,14 +25766,6 @@
   {
     "action": "Microsoft.ContainerService/fleets/managedNamespaces/delete",
     "description": "Delete a fleet managed namespace"
-  },
-  {
-    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listCredentials/action",
-    "description": "List fleet managed namespace credentials"
-  },
-  {
-    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listMemberCredentials/action",
-    "description": "List fleet managed namespace member credentials"
   },
   {
     "action": "Microsoft.ContainerService/fleets/managedNamespaces/read",
@@ -32112,6 +32164,62 @@
     "description": "Create or update a DataLakeStore account."
   },
   {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/delete",
+    "description": "Delete a Database Migration Service resource."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/discoverDatabaseObjects/action",
+    "description": "Discover databases and schemas from the source and target of a Database Migration Service."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/checkConnectivity/action",
+    "description": "Test connectivity to the source and target databases of a migration."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/databaseStatuses/read",
+    "description": "Retrieve the per-database status of a migration."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/delete",
+    "description": "Delete a migration in a Database Migration Service."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/discover/action",
+    "description": "Discover databases and schemas from the source of a migration."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/read",
+    "description": "Retrieve the details of a migration in a Database Migration Service."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/schemaStatuses/read",
+    "description": "Retrieve the per-schema status of a migration."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/start/action",
+    "description": "Validate and start a migration run."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/tableStatuses/read",
+    "description": "Retrieve the per-table status of a migration."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/write",
+    "description": "Create or update a migration in a Database Migration Service, including cancel and cutover."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/read",
+    "description": "Retrieve the details of a Database Migration Service resource."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/testConnectivity/action",
+    "description": "Test connectivity to the source and target databases from a Database Migration Service."
+  },
+  {
+    "action": "Microsoft.DataMigration/databaseMigrationServices/write",
+    "description": "Create or update a Database Migration Service resource."
+  },
+  {
     "action": "Microsoft.DataMigration/databaseMigrations/cancel/action",
     "description": "Stop ongoing migration for the database"
   },
@@ -36432,6 +36540,10 @@
     "description": "List keys of a database account"
   },
   {
+    "action": "Microsoft.DocumentDB/databaseAccounts/metadata/read",
+    "description": "(IN DEVELOPMENT) Read metadata for a database account."
+  },
+  {
     "action": "Microsoft.DocumentDB/databaseAccounts/mongoMIRoleAssignments/delete",
     "description": "Delete a Mongo MI Role Assignment"
   },
@@ -36680,8 +36792,40 @@
     "description": "Create or update a Client Encryption Key."
   },
   {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/changeFeed/read",
+    "description": "(IN DEVELOPMENT) Read change feed from a SQL container."
+  },
+  {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/delete",
-    "description": "Delete a SQL container."
+    "description": "(IN DEVELOPMENT) Delete a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/executeQuery/action",
+    "description": "(IN DEVELOPMENT) Execute a query on a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/executeStoredProcedure/action",
+    "description": "(IN DEVELOPMENT) Execute a stored procedure on a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/delete",
+    "description": "(IN DEVELOPMENT) Delete an item from a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/read",
+    "description": "(IN DEVELOPMENT) Read an item from a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/unmask/action",
+    "description": "(IN DEVELOPMENT) Unmask an item from a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/write",
+    "description": "(IN DEVELOPMENT) Write an item in a SQL container."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/manageConflicts/action",
+    "description": "(IN DEVELOPMENT) Manage conflicts in a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/partitionMerge/action",
@@ -36689,19 +36833,19 @@
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/read",
-    "description": "Read a SQL container or list all the SQL containers."
+    "description": "(IN DEVELOPMENT) Read a SQL containers or list all the SQL containers."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures/delete",
-    "description": "Delete a SQL stored procedure."
+    "description": "(IN DEVELOPMENT) Delete a stored procedure on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures/read",
-    "description": "Read a SQL stored procedure or list all the SQL stored procedures."
+    "description": "(IN DEVELOPMENT) Read a stored procedure on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures/write",
-    "description": "Create or update a SQL stored procedure."
+    "description": "(IN DEVELOPMENT) Write a stored procedure on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/throughputSettings/migrateToAutoscale/action",
@@ -36729,39 +36873,39 @@
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/triggers/delete",
-    "description": "Delete a SQL trigger."
+    "description": "(IN DEVELOPMENT) Delete a trigger on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/triggers/read",
-    "description": "Read a SQL trigger or list all the SQL triggers."
+    "description": "(IN DEVELOPMENT) Read a trigger on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/triggers/write",
-    "description": "Create or update a SQL trigger."
+    "description": "(IN DEVELOPMENT) Write a trigger on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/userDefinedFunctions/delete",
-    "description": "Delete a SQL user defined function."
+    "description": "(IN DEVELOPMENT) Delete a user-defined function on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/userDefinedFunctions/read",
-    "description": "Read a SQL user defined function or list all the SQL user defined functions."
+    "description": "(IN DEVELOPMENT) Read a user-defined function on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/userDefinedFunctions/write",
-    "description": "Create or update a SQL user defined function."
+    "description": "(IN DEVELOPMENT) Write a user-defined function on a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/write",
-    "description": "Create or update a SQL container."
+    "description": "(IN DEVELOPMENT) Create a SQL container."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/delete",
-    "description": "Delete a SQL database."
+    "description": "(IN DEVELOPMENT) Delete a SQL database."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/read",
-    "description": "Read a SQL database or list all the SQL databases."
+    "description": "(IN DEVELOPMENT) Read a SQL database or list all the SQL databases."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/throughputSettings/migrateToAutoscale/action",
@@ -36789,7 +36933,7 @@
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/write",
-    "description": "Create a SQL database."
+    "description": "(IN DEVELOPMENT) Create a SQL database."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/sqlRoleAssignments/delete",
@@ -36858,6 +37002,14 @@
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/tables/write",
     "description": "Create or update a table."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/throughputSettings/read",
+    "description": "(IN DEVELOPMENT) Read account-level throughput settings."
+  },
+  {
+    "action": "Microsoft.DocumentDB/databaseAccounts/throughputSettings/write",
+    "description": "(IN DEVELOPMENT) Write account-level throughput settings."
   },
   {
     "action": "Microsoft.DocumentDB/databaseAccounts/validateForLongTermProtection/action",
@@ -37992,6 +38144,22 @@
     "description": "Update a CapacityPool"
   },
   {
+    "action": "Microsoft.Edge/capacitySlices/delete",
+    "description": "Delete a CapacitySlice"
+  },
+  {
+    "action": "Microsoft.Edge/capacitySlices/internalCapacitySlices/read",
+    "description": "List InternalCapacitySlice resources by CapacitySlice"
+  },
+  {
+    "action": "Microsoft.Edge/capacitySlices/read",
+    "description": "List CapacitySlice resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.Edge/capacitySlices/write",
+    "description": "Create a CapacitySlice"
+  },
+  {
     "action": "Microsoft.Edge/configTemplates/configTemplateMetadatas/delete",
     "description": "Delete a ConfigTemplateMetadata Resource"
   },
@@ -38278,6 +38446,18 @@
   {
     "action": "Microsoft.Edge/contexts/write",
     "description": "update an Context Resource"
+  },
+  {
+    "action": "Microsoft.Edge/delegatedCapacityPools/delete",
+    "description": "Delete a DelegatedCapacityPool"
+  },
+  {
+    "action": "Microsoft.Edge/delegatedCapacityPools/read",
+    "description": "List DelegatedCapacityPool resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.Edge/delegatedCapacityPools/write",
+    "description": "Create a DelegatedCapacityPool"
   },
   {
     "action": "Microsoft.Edge/diagnostics/delete",
@@ -40460,6 +40640,30 @@
     "description": "write fluidRelayServers"
   },
   {
+    "action": "Microsoft.FoundryLocal/modelDeployments/delete",
+    "description": "Delete a ModelDeployment"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelDeployments/read",
+    "description": "List ModelDeployment resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelDeployments/write",
+    "description": "Create a ModelDeployment"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/models/delete",
+    "description": "Delete a Model"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/models/read",
+    "description": "List Model resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/models/write",
+    "description": "Create a Model"
+  },
+  {
     "action": "Microsoft.GCPConnector/providerPermissions/read",
     "description": "read providerPermissions"
   },
@@ -40978,6 +41182,10 @@
   {
     "action": "Microsoft.HealthBot/healthBots/AIActions/ClinicalCoder/Process/Action",
     "description": "Process health data in Clinical Coder service API"
+  },
+  {
+    "action": "Microsoft.HealthBot/healthBots/AIActions/EAndM/Process/Action",
+    "description": "Process health data in EAndM service API"
   },
   {
     "action": "Microsoft.HealthBot/healthBots/AIActions/EBMcalc/Process/Action",
@@ -41673,7 +41881,7 @@
   },
   {
     "action": "Microsoft.HorizonDb/clusters/administrators/read",
-    "description": "Gets the specified EntraID administrator for the HorizonDb cluster."
+    "description": "Lists all EntraID administrators for the specified HorizonDb cluster."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/administrators/write",
@@ -41681,11 +41889,11 @@
   },
   {
     "action": "Microsoft.HorizonDb/clusters/authentications/read",
-    "description": "Return the list of HorizonDb clusters or gets the properties for the specified cluster."
+    "description": "Lists the two service-created authentication configurations, passwordMethod and microsoftEntra, including disabled methods. Returns persisted authentication state without credentials or data-plane calls."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/authentications/write",
-    "description": "Asynchronously creates the initial password administrator or updates password authentication. State is required. Initial creation requires Enabled, administratorLogin and administratorLoginPassword. An existing username cannot be supplied again. Disabling requires enabled Microsoft Entra authentication and cannot include credentials. Both 201 creation and 200 replacement responses represent accepted asynchronous operations and include polling headers; poll the operation to determine its final outcome."
+    "description": "Creates or replaces the service-created Microsoft Entra authentication method. State Enabled enables the feature and State Disabled disables it; no additional properties are required. Repeating the same request is idempotent. Disabling the feature does not remove or modify database roles or users previously created through the Microsoft Entra administrator API or directly through pgaadauth extension functions."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/delete",
@@ -41709,7 +41917,7 @@
   },
   {
     "action": "Microsoft.HorizonDb/clusters/microsoftEntraAdministrators/read",
-    "description": "Gets the specified EntraID administrator for the HorizonDb cluster."
+    "description": "Lists all EntraID administrators for the specified HorizonDb cluster."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/microsoftEntraAdministrators/write",
@@ -41725,7 +41933,7 @@
   },
   {
     "action": "Microsoft.HorizonDb/clusters/pools/firewallRules/read",
-    "description": "Gets the properties for the specified HorizonDb firewall rule."
+    "description": "Lists all firewall rules for the specified HorizonDb pool."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/pools/firewallRules/write",
@@ -41796,12 +42004,16 @@
     "description": "Approves or rejects an existing HorizonDb private endpoint connection."
   },
   {
+    "action": "Microsoft.HorizonDb/clusters/privateEndpointConnectionsApproval/action",
+    "description": "Auto Approve Private Endpoint Connection"
+  },
+  {
     "action": "Microsoft.HorizonDb/clusters/privateLinkResources/read",
     "description": "Returns the list of private link resources or gets the specified private link resource for a HorizonDb cluster."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/read",
-    "description": "Lists all HorizonDb clusters in the subscription."
+    "description": "Return the list of HorizonDb clusters or gets the properties for the specified cluster."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/systemAiModels/delete",
@@ -41825,7 +42037,7 @@
   },
   {
     "action": "Microsoft.HorizonDb/parameterGroups/read",
-    "description": "Lists all HorizonDb parameter groups in the subscription."
+    "description": "Gets the properties for the specified HorizonDb parameter group."
   },
   {
     "action": "Microsoft.HorizonDb/parameterGroups/versions/read",
@@ -48344,6 +48556,18 @@
     "description": "Disables the workflow."
   },
   {
+    "action": "Microsoft.Logic/workflows/drafts/read",
+    "description": "Reads the workflow draft."
+  },
+  {
+    "action": "Microsoft.Logic/workflows/drafts/run/action",
+    "description": "Starts a run of the workflow draft."
+  },
+  {
+    "action": "Microsoft.Logic/workflows/drafts/write",
+    "description": "Creates or updates the workflow draft."
+  },
+  {
     "action": "Microsoft.Logic/workflows/enable/action",
     "description": "Enables the workflow."
   },
@@ -49804,40 +50028,128 @@
     "description": "Updates an EdgeConnector."
   },
   {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/accessControlLists/delete",
+    "description": "Delete a AccessControlListResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/accessControlLists/read",
+    "description": "List AccessControlListResource resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/accessControlLists/write",
+    "description": "Update a AccessControlListResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/acknowledgeDisruptiveRollout/action",
+    "description": "Acknowledge the current DisruptiveRolloutPlan for this fabric, releasing the next rollout batch. Long-running: the operation returns once the plan controller observes the acknowledgement stamp for the supplied `planRevision`, not when the rollout finishes -- poll `properties.disruptiveRollout` for rollout progress. A `planRevision` that no longer matches the operator's current plan returns 409 Conflict carrying the current revision. Idempotent: re-acknowledging the same revision is a no-op success. Acknowledge and discard are mutually exclusive for a given plan revision. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`."
+  },
+  {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/delegations/delete",
-    "description": "Deletes the specified FabricDelegation."
+    "description": "Deletes the resource using the August response contract."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/delegations/read",
-    "description": "Lists FabricDelegations by Fabric."
+    "description": "Lists FabricDelegations by subscription."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/delegations/write",
-    "description": "Updates a FabricDelegation."
+    "description": "Applies a sparse update. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/delete",
-    "description": "Deletes the specified Fabric."
+    "description": "Deletes the resource using the August response contract."
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/discardDisruptiveRollout/action",
+    "description": "Discard the current DisruptiveRolloutPlan for this fabric, aborting the pending rollout. Long-running: the operation returns once the plan controller observes the discard for the supplied `planRevision` and transitions the plan to `Discarded`. A `planRevision` that no longer matches the operator's current plan returns 409 Conflict carrying the current revision. Idempotent: re-discarding the same revision is a no-op success. Acknowledge and discard are mutually exclusive for a given plan revision. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`."
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/delete",
+    "description": "Delete a ExternalConnectionResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/read",
+    "description": "List ExternalConnectionResource resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/vrfAttachments/delete",
+    "description": "Delete a VrfAttachmentResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/vrfAttachments/read",
+    "description": "List VrfAttachmentResource resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/vrfAttachments/write",
+    "description": "Update a VrfAttachmentResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/write",
+    "description": "Update a ExternalConnectionResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/migrate/action",
+    "description": "Move this fabric's management plane from the Azure-hosted operator to the operator on its associated on-prem cluster, using the custom location specified in the request body. Requires the Fabric to already carry its cluster association (`clusterResourceId`) and to be cloud-hosted (`managementPlaneLocation` absent or `Cloud`). Long-running: the operation records the intent, and completes once the cloud operator has released the Fabric (its host-access ownership is torn down and no further cloud-side mutation will occur), not when the on-prem operator has taken it over -- poll `managementPlaneLocation` for `OnPrem` and `managementPlaneTransition` for the hand-off's progress and any hold. While the hand-off is in flight, PUT, PATCH, DELETE, and mutating actions are refused with `FabricTransitioning`. Idempotent: invoking it on a Fabric whose hand-off is already in flight returns the in-flight operation's outcome. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`."
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/previewFabricVersionChange/action",
+    "description": "Preflight a prospective fabricVersion change without applying it. Read-only: returns disruption summary, affected device count, and range-check results computed against the Fabric's pinned FabricSku.supportedFabricVersions snapshot. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`."
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/racks/delete",
+    "description": "Delete a RackResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/racks/read",
+    "description": "List RackResource resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/racks/write",
+    "description": "Update a RackResource"
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/read",
     "description": "Lists Fabrics by subscription."
   },
   {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/routePolicies/delete",
+    "description": "Delete a RoutePolicyResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/routePolicies/read",
+    "description": "List RoutePolicyResource resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/routePolicies/write",
+    "description": "Update a RoutePolicyResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/delete",
+    "description": "Delete a UplinkResource"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/read",
+    "description": "List UplinkResource resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/write",
+    "description": "Update a UplinkResource"
+  },
+  {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vlans/delete",
-    "description": "Deletes the specified Vlan."
+    "description": "Deletes the resource using the August response contract."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vlans/read",
-    "description": "Lists Vlans by Fabric."
+    "description": "Lists Vlans by subscription."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vlans/write",
-    "description": "Updates a Vlan."
+    "description": "Applies a sparse update. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/delegations/delete",
-    "description": "Deletes the specified VrfDelegation."
+    "description": "Deletes the resource using the August response contract."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/delegations/read",
@@ -49845,15 +50157,15 @@
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/delegations/write",
-    "description": "Updates a VrfDelegation."
+    "description": "Applies a sparse update. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/delete",
-    "description": "Deletes the specified Vrf."
+    "description": "Deletes the resource using the August response contract."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/networks/delete",
-    "description": "Deletes the specified Network."
+    "description": "Deletes the resource using the August response contract."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/networks/read",
@@ -49861,7 +50173,7 @@
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/networks/write",
-    "description": "Updates a Network."
+    "description": "Applies a sparse update. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/peerings/delete",
@@ -49877,7 +50189,7 @@
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/read",
-    "description": "Lists Vrfs by Fabric."
+    "description": "Lists Vrfs by subscription."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/servicePeers/confirmAttachment/action",
@@ -49885,7 +50197,7 @@
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/servicePeers/delete",
-    "description": "Deletes the specified ServicePeer."
+    "description": "Deletes the resource using the August response contract."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/servicePeers/prepareAttachment/action",
@@ -49901,15 +50213,15 @@
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/servicePeers/write",
-    "description": "Updates a ServicePeer."
+    "description": "Applies a sparse update. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/write",
-    "description": "Updates a Vrf."
+    "description": "Applies a sparse update. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/write",
-    "description": "Updates a Fabric."
+    "description": "Applies a sparse update to the fabric. Returns the updated resource when complete, or accepts the update for asynchronous processing."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/internetGatewayRules/delete",
@@ -58612,6 +58924,18 @@
     "description": "Write operation"
   },
   {
+    "action": "Microsoft.Nutanix/PodConnections/delete",
+    "description": "Delete operation"
+  },
+  {
+    "action": "Microsoft.Nutanix/PodConnections/read",
+    "description": "Read operation"
+  },
+  {
+    "action": "Microsoft.Nutanix/PodConnections/write",
+    "description": "Write operation"
+  },
+  {
     "action": "Microsoft.OffAzure/hypervSites/clientGroupMembers/action",
     "description": "Generates client group members view with dependency map data"
   },
@@ -63821,11 +64145,15 @@
   },
   {
     "action": "Microsoft.Pki/pkis/certificateAuthorities/read",
-    "description": "Lists all the certificate authorities in a PKI resource."
+    "description": "Gets the specified certificate authority."
+  },
+  {
+    "action": "Microsoft.Pki/pkis/certificateAuthorities/revoke/action",
+    "description": "Revokes a certificate issued by a certificate authority."
   },
   {
     "action": "Microsoft.Pki/pkis/certificateAuthorities/write",
-    "description": "Updates some properties of a certificate authority, while not touching other properties."
+    "description": "Creates or updates a certificate authority."
   },
   {
     "action": "Microsoft.Pki/pkis/delete",
@@ -63840,20 +64168,24 @@
     "description": "Allow to use enrollment policies for enrolling certificates"
   },
   {
+    "action": "Microsoft.Pki/pkis/enrollmentPolicies/intermediateEnroll/action",
+    "description": "Enrolls an intermediate certificate using an enrollment policy."
+  },
+  {
     "action": "Microsoft.Pki/pkis/enrollmentPolicies/read",
-    "description": "Lists all the enrollment policies in a PKI resource."
+    "description": "Gets the specified enrollment policy."
   },
   {
     "action": "Microsoft.Pki/pkis/enrollmentPolicies/write",
-    "description": "Updates some properties of an enrollment policy, while not touching other properties."
+    "description": "Creates or updates an enrollment policy."
   },
   {
     "action": "Microsoft.Pki/pkis/read",
-    "description": "Lists all the PKI resources in a resource group."
+    "description": "Gets the specified PKI resource."
   },
   {
     "action": "Microsoft.Pki/pkis/write",
-    "description": "Updates some properties of a PKI resource, while not touching other properties."
+    "description": "Creates or updates a PKI resource."
   },
   {
     "action": "Microsoft.PlatformValidation/cloudValidations/delete",
@@ -66284,6 +66616,50 @@
     "description": "Creates/Updates the specified resource subscription"
   },
   {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/delete",
+    "description": "Deletes the specified resource subscriptions hub"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/read",
+    "description": "Gets the specified resource subscriptions hub"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/cancel/action",
+    "description": "Cancels the specified resource subscriptions hub release"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/delete",
+    "description": "Deletes the specified resource subscriptions hub release"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/read",
+    "description": "Gets the specified resource subscriptions hub release"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/rollouts/delete",
+    "description": "Deletes the specified release rollout"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/rollouts/read",
+    "description": "Gets the specified release rollout"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/rollouts/write",
+    "description": "Creates/Updates the specified release rollout"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/snapshots/read",
+    "description": "Gets the specified release snapshot"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/write",
+    "description": "Creates/Updates the specified resource subscriptions hub release"
+  },
+  {
+    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/write",
+    "description": "Creates/Updates the specified resource subscriptions hub"
+  },
+  {
     "action": "Microsoft.ResourceNotifications/systemTopics/subscribetoaksresources/action",
     "description": "Permission to perform creation and event subscription creation on a aksresources system topic"
   },
@@ -66837,11 +67213,47 @@
   },
   {
     "action": "Microsoft.Scom/managedInstances/delete",
-    "description": "Delete a SCOM monitoring instance"
+    "description": "Delete a SCOM managed instance"
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getManagedGateways/action",
+    "description": "Getting the List of specified type of resource attached to a SCOM managed instance based on filter and sorting conditions."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getManagedGatewaysHealthSummary/action",
+    "description": "Getting Health Status Summary of specified type of resource attached to a SCOM managed instance based on filter conditions."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getMonitoredResources/action",
+    "description": "Getting the List of specified type of resource attached to a SCOM managed instance based on filter and sorting conditions."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getMonitoredResourcesHealthSummary/action",
+    "description": "Getting Health Status Summary of specified type of resource attached to a SCOM managed instance based on filter conditions."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getResourceHealthStatusSummary/action",
+    "description": "Getting Health Status Summary of specified type of resource attached to a SCOM managed instance based on filter conditions."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getResourceSummary/action",
+    "description": "Getting the summary of monitored resources and manage gateway attached to a SCOM managed instance."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/getResourcesList/action",
+    "description": "Getting the List of specified type of resource attached to a SCOM managed instance based on filter and sorting conditions."
   },
   {
     "action": "Microsoft.Scom/managedInstances/linkLogAnalytics/action",
     "description": "Link Log Analytics workspace for SCOM monitoring instance"
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/linkLogAnalyticsWorkspace/action",
+    "description": "Link Log Analytics workspace for SCOM monitoring instance"
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/linkManagedGrafana/action",
+    "description": "Link managed grafana instance to SCOM MI instance"
   },
   {
     "action": "Microsoft.Scom/managedInstances/managedGateways/delete",
@@ -66868,28 +67280,68 @@
     "description": "Create or update a monitored resource."
   },
   {
+    "action": "Microsoft.Scom/managedInstances/offboardGateway/action",
+    "description": "Gateway removal approval for deleting gateway."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/offboardManagedGateway/action",
+    "description": "Gateway removal approval for deleting gateway."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/offboardMonitoredResource/action",
+    "description": "Api to remove monitored resource from management server."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/onboardGateway/action",
+    "description": "Gateway approval for onboarding gateway."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/onboardManagedGateway/action",
+    "description": "Gateway approval for onboarding gateway."
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/patchManagementServers/action",
+    "description": "Update SCOM servers with latest scom software."
+  },
+  {
     "action": "Microsoft.Scom/managedInstances/patchServers/action",
-    "description": "Update SCOM servers with latest scom software"
+    "description": "Update SCOM servers with latest scom software."
   },
   {
     "action": "Microsoft.Scom/managedInstances/read",
-    "description": "Get SCOM monitoring instance details"
+    "description": "Lists all SCOM managed instances in a resource group"
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/setManagementServerCount/action",
+    "description": "Scaling SCOM managed instance."
   },
   {
     "action": "Microsoft.Scom/managedInstances/setServerCount/action",
-    "description": "Scaling SCOM monitoring instance"
+    "description": "Scaling SCOM managed instance."
   },
   {
     "action": "Microsoft.Scom/managedInstances/unlinkLogAnalytics/action",
     "description": "Unlink Log Analytics workspace for SCOM monitoring instance"
   },
   {
+    "action": "Microsoft.Scom/managedInstances/unlinkLogAnalyticsWorkspace/action",
+    "description": "Unlink Log Analytics workspace for SCOM monitoring instance"
+  },
+  {
+    "action": "Microsoft.Scom/managedInstances/unlinkManagedGrafana/action",
+    "description": "Unlink managed grafana instance from SCOM MI instance"
+  },
+  {
     "action": "Microsoft.Scom/managedInstances/updateLogAnalytics/action",
     "description": "Update configuration for log analytics linking for SCOM monitoring instance"
   },
   {
+    "action": "Microsoft.Scom/managedInstances/updateLogAnalyticsWorkspace/action",
+    "description": "Update configuration for log analytics linking for SCOM monitoring instance"
+  },
+  {
     "action": "Microsoft.Scom/managedInstances/write",
-    "description": "Patch SCOM managed instance"
+    "description": "Create or update SCOM managed instance"
   },
   {
     "action": "Microsoft.Search/offerings/read",
@@ -70440,6 +70892,10 @@
     "description": "Deletes an existing  managed instance."
   },
   {
+    "action": "Microsoft.Sql/managedInstances/distributedAvailabilityGroups/databaseOperations/read",
+    "description": "Return the list of database operations or gets the properties of the specified database operation of a distributed availability group."
+  },
+  {
     "action": "Microsoft.Sql/managedInstances/distributedAvailabilityGroups/delete",
     "description": "Deletes a distributed availability group."
   },
@@ -70622,6 +71078,14 @@
   {
     "action": "Microsoft.Sql/managedInstances/serverConfigurationOptions/write",
     "description": "Updates Azure SQL Managed Instance's Server Configuration Option properties for the specified instance."
+  },
+  {
+    "action": "Microsoft.Sql/managedInstances/serverProtectionSettings/read",
+    "description": "Gets the server protection settings for the managed instance."
+  },
+  {
+    "action": "Microsoft.Sql/managedInstances/serverProtectionSettings/write",
+    "description": "Creates or updates the server protection settings for the managed instance."
   },
   {
     "action": "Microsoft.Sql/managedInstances/serverTrustCertificates/delete",
@@ -71756,6 +72220,14 @@
     "description": "Change the server threat detection policy for a given server"
   },
   {
+    "action": "Microsoft.Sql/servers/serverProtectionSettings/read",
+    "description": "Gets the server protection settings for the server."
+  },
+  {
+    "action": "Microsoft.Sql/servers/serverProtectionSettings/write",
+    "description": "Creates or updates the server protection settings for the server."
+  },
+  {
     "action": "Microsoft.Sql/servers/serviceObjectives/read",
     "description": "Retrieve list of service level objectives (also known as performance tiers) available on a given server"
   },
@@ -72348,6 +72820,10 @@
     "description": "Restore file share"
   },
   {
+    "action": "Microsoft.Storage/storageAccounts/fileServices/shares/revert/action",
+    "description": "Revert File Share"
+  },
+  {
     "action": "Microsoft.Storage/storageAccounts/fileServices/shares/write",
     "description": "Create or update file share"
   },
@@ -72438,6 +72914,18 @@
   {
     "action": "Microsoft.Storage/storageAccounts/managementPolicies/write",
     "description": "Put storage account management policies"
+  },
+  {
+    "action": "Microsoft.Storage/storageAccounts/metadataPolicies/delete",
+    "description": ""
+  },
+  {
+    "action": "Microsoft.Storage/storageAccounts/metadataPolicies/read",
+    "description": ""
+  },
+  {
+    "action": "Microsoft.Storage/storageAccounts/metadataPolicies/write",
+    "description": ""
   },
   {
     "action": "Microsoft.Storage/storageAccounts/networkSecurityPerimeterAssociationProxies/delete",
@@ -73426,6 +73914,10 @@
   {
     "action": "Microsoft.SupercomputerInfrastructure/supercomputers/read",
     "description": "Get a Supercomputer"
+  },
+  {
+    "action": "Microsoft.SupercomputerInfrastructure/supercomputers/scaleOutNetworks/read",
+    "description": "Get a ScaleOutNetwork"
   },
   {
     "action": "Microsoft.SupercomputerInfrastructure/supercomputers/switches/packetCapture/action",
@@ -74778,6 +75270,10 @@
   {
     "action": "Microsoft.Web/connectorGateways/delete",
     "description": "Deletes an existing Connector Gateway"
+  },
+  {
+    "action": "Microsoft.Web/connectorGateways/generateTools/action",
+    "description": "Generates tools for a Connector Gateway"
   },
   {
     "action": "Microsoft.Web/connectorGateways/mcpserverconfigs/action",

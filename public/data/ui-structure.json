@@ -3408,81 +3408,6 @@
             ],
             "totalOps": 4,
             "priority": 999
-          },
-          {
-            "key": "workloadSpaces",
-            "name": "workload Spaces",
-            "provider": "Microsoft.Compute",
-            "actions": [
-              {
-                "label": "Read",
-                "ops": [
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/capabilities/read",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/read",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/read",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/read",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Write",
-                "ops": [
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/capabilities/write",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/write",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/write",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/write",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Delete",
-                "ops": [
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/capabilities/delete",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/delete",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/delete",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/delete",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              }
-            ],
-            "totalOps": 12,
-            "priority": 999
           }
         ]
       },
@@ -4201,8 +4126,8 @@
         ]
       }
     ],
-    "totalTypes": 55,
-    "totalOps": 630
+    "totalTypes": 54,
+    "totalOps": 618
   },
   {
     "name": "Networking",
@@ -4789,11 +4714,35 @@
                 "label": "Read",
                 "ops": [
                   {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/accessControlLists/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ManagedNetworkFabric/fabrics/delegations/read",
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/vrfAttachments/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/racks/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ManagedNetworkFabric/fabrics/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/routePolicies/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/read",
                     "type": "action"
                   },
                   {
@@ -4827,7 +4776,31 @@
                 "label": "Write",
                 "ops": [
                   {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/accessControlLists/write",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ManagedNetworkFabric/fabrics/delegations/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/vrfAttachments/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/racks/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/routePolicies/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/write",
                     "type": "action"
                   },
                   {
@@ -4865,11 +4838,35 @@
                 "label": "Delete",
                 "ops": [
                   {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/accessControlLists/delete",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ManagedNetworkFabric/fabrics/delegations/delete",
                     "type": "action"
                   },
                   {
                     "action": "Microsoft.ManagedNetworkFabric/fabrics/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/externalConnections/vrfAttachments/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/racks/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/routePolicies/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/uplinks/delete",
                     "type": "action"
                   },
                   {
@@ -4903,6 +4900,22 @@
                 "label": "Action",
                 "ops": [
                   {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/acknowledgeDisruptiveRollout/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/discardDisruptiveRollout/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/migrate/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ManagedNetworkFabric/fabrics/previewFabricVersionChange/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ManagedNetworkFabric/fabrics/vrfs/servicePeers/confirmAttachment/action",
                     "type": "action"
                   },
@@ -4918,7 +4931,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 27,
+            "totalOps": 49,
             "priority": 999
           },
           {
@@ -14543,7 +14556,7 @@
       }
     ],
     "totalTypes": 149,
-    "totalOps": 1537
+    "totalOps": 1559
   },
   {
     "name": "Storage",
@@ -15661,6 +15674,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Storage/storageAccounts/metadataPolicies/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Storage/storageAccounts/networkSecurityPerimeterAssociationProxies/read",
                     "type": "action"
                   },
@@ -15827,6 +15844,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Storage/storageAccounts/metadataPolicies/write",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Storage/storageAccounts/networkSecurityPerimeterAssociationProxies/write",
                     "type": "action"
                   },
@@ -15942,6 +15963,10 @@
                   },
                   {
                     "action": "Microsoft.Storage/storageAccounts/managementPolicies/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Storage/storageAccounts/metadataPolicies/delete",
                     "type": "action"
                   },
                   {
@@ -16119,6 +16144,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Storage/storageAccounts/fileServices/shares/revert/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Storage/storageAccounts/fileServices/takeOwnership/action",
                     "type": "dataAction"
                   },
@@ -16250,7 +16279,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 166,
+            "totalOps": 170,
             "priority": 1
           },
           {
@@ -17159,7 +17188,7 @@
       }
     ],
     "totalTypes": 28,
-    "totalOps": 478
+    "totalOps": 482
   },
   {
     "name": "Databases",
@@ -19006,6 +19035,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/metadata/read",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.DocumentDB/databaseAccounts/mongodbDatabases/collections/read",
                     "type": "action"
                   },
@@ -19078,6 +19111,14 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/changeFeed/read",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/read",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/read",
                     "type": "action"
                   },
@@ -19120,9 +19161,13 @@
                   {
                     "action": "Microsoft.DocumentDB/databaseAccounts/tables/throughputSettings/read",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/throughputSettings/read",
+                    "type": "dataAction"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               },
               {
                 "label": "Write",
@@ -19304,6 +19349,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/write",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures/write",
                     "type": "action"
                   },
@@ -19356,11 +19405,15 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/throughputSettings/write",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.DocumentDB/databaseAccounts/write",
                     "type": "action"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               },
               {
                 "label": "Delete",
@@ -19482,6 +19535,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/delete",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/storedProcedures/delete",
                     "type": "action"
                   },
@@ -19518,7 +19575,7 @@
                     "type": "action"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               },
               {
                 "label": "Action",
@@ -19716,6 +19773,22 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/executeQuery/action",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/executeStoredProcedure/action",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/items/unmask/action",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/manageConflicts/action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.DocumentDB/databaseAccounts/sqlDatabases/containers/partitionMerge/action",
                     "type": "action"
                   },
@@ -19764,10 +19837,10 @@
                     "type": "action"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               }
             ],
-            "totalOps": 212,
+            "totalOps": 223,
             "priority": 3
           },
           {
@@ -21021,6 +21094,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Sql/servers/serverProtectionSettings/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Sql/servers/serviceObjectives/read",
                     "type": "action"
                   },
@@ -21188,6 +21265,10 @@
                   },
                   {
                     "action": "Microsoft.Sql/servers/securityAlertPolicies/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Sql/servers/serverProtectionSettings/write",
                     "type": "action"
                   },
                   {
@@ -21402,7 +21483,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 138,
+            "totalOps": 140,
             "priority": 1
           },
           {
@@ -22130,6 +22211,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Sql/managedInstances/distributedAvailabilityGroups/databaseOperations/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Sql/managedInstances/distributedAvailabilityGroups/read",
                     "type": "action"
                   },
@@ -22199,6 +22284,10 @@
                   },
                   {
                     "action": "Microsoft.Sql/managedInstances/serverConfigurationOptions/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Sql/managedInstances/serverProtectionSettings/read",
                     "type": "action"
                   },
                   {
@@ -22333,6 +22422,10 @@
                   },
                   {
                     "action": "Microsoft.Sql/managedInstances/serverConfigurationOptions/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Sql/managedInstances/serverProtectionSettings/write",
                     "type": "action"
                   },
                   {
@@ -22547,7 +22640,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 123,
+            "totalOps": 126,
             "priority": 999
           },
           {
@@ -22857,7 +22950,7 @@
       }
     ],
     "totalTypes": 32,
-    "totalOps": 1187
+    "totalOps": 1203
   },
   {
     "name": "Web + Serverless",
@@ -27775,6 +27868,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.App/sandboxGroups/ingressLabels/read",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.App/sandboxGroups/read",
                     "type": "action"
                   },
@@ -27862,6 +27959,10 @@
                   },
                   {
                     "action": "Microsoft.App/sandboxGroups/egressPolicies/write",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.App/sandboxGroups/ingressLabels/write",
                     "type": "dataAction"
                   },
                   {
@@ -27956,6 +28057,10 @@
                   },
                   {
                     "action": "Microsoft.App/sandboxGroups/egressPolicies/delete",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.App/sandboxGroups/ingressLabels/delete",
                     "type": "dataAction"
                   },
                   {
@@ -28056,7 +28161,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 71,
+            "totalOps": 74,
             "priority": 999
           },
           {
@@ -28672,6 +28777,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Web/connectorGateways/generateTools/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Web/connectorGateways/mcpserverconfigs/action",
                     "type": "action"
                   },
@@ -28683,7 +28792,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 23,
+            "totalOps": 24,
             "priority": 999
           },
           {
@@ -31986,7 +32095,7 @@
       }
     ],
     "totalTypes": 73,
-    "totalOps": 1804
+    "totalOps": 1808
   },
   {
     "name": "Containers",
@@ -39040,18 +39149,6 @@
                     "type": "action"
                   },
                   {
-                    "action": "Microsoft.ContainerService/fleets/listMemberCredentials/action",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listCredentials/action",
-                    "type": "action"
-                  },
-                  {
-                    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listMemberCredentials/action",
-                    "type": "action"
-                  },
-                  {
                     "action": "Microsoft.ContainerService/fleets/members/authentication.k8s.io/userextras/impersonate/action",
                     "type": "dataAction"
                   },
@@ -39139,7 +39236,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 697,
+            "totalOps": 694,
             "priority": 999
           },
           {
@@ -41020,7 +41117,7 @@
       }
     ],
     "totalTypes": 30,
-    "totalOps": 2048
+    "totalOps": 2045
   },
   {
     "name": "Security",
@@ -49564,6 +49661,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/OpenAI/decisions/write",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/OpenAI/deployments/write",
                     "type": "dataAction"
                   },
@@ -52304,6 +52405,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/MAI/responses/action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/managedNetworks/batchOutboundRules/action",
                     "type": "action"
                   },
@@ -52656,6 +52761,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/SpeechServices/duplex/live/sessions/action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/SpeechServices/issuetoken/action",
                     "type": "dataAction"
                   },
@@ -52887,7 +52996,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 1675,
+            "totalOps": 1678,
             "priority": 1
           },
           {
@@ -54870,7 +54979,7 @@
       }
     ],
     "totalTypes": 19,
-    "totalOps": 2106
+    "totalOps": 2109
   },
   {
     "name": "Monitor",
@@ -64627,10 +64736,6 @@
                     "type": "action"
                   },
                   {
-                    "action": "Microsoft.Automation/automationAccounts/sourceControls/listKeys/write",
-                    "type": "action"
-                  },
-                  {
                     "action": "Microsoft.Automation/automationAccounts/sourceControls/write",
                     "type": "action"
                   },
@@ -64848,6 +64953,10 @@
                   },
                   {
                     "action": "Microsoft.Automation/automationAccounts/schedules/getCount/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Automation/automationAccounts/sourceControls/listKeys/action",
                     "type": "action"
                   },
                   {
@@ -70397,6 +70506,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Logic/workflows/drafts/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Logic/workflows/read",
                     "type": "action"
                   },
@@ -70447,6 +70560,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Logic/workflows/drafts/write",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Logic/workflows/write",
                     "type": "action"
                   }
@@ -70488,6 +70605,10 @@
                   },
                   {
                     "action": "Microsoft.Logic/workflows/disable/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Logic/workflows/drafts/run/action",
                     "type": "action"
                   },
                   {
@@ -70566,7 +70687,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 39,
+            "totalOps": 42,
             "priority": 1
           },
           {
@@ -72054,7 +72175,7 @@
       }
     ],
     "totalTypes": 40,
-    "totalOps": 719
+    "totalOps": 722
   },
   {
     "name": "Analytics",
@@ -90076,6 +90197,63 @@
             "priority": 999
           },
           {
+            "key": "messagingTransferFlows",
+            "name": "messaging Transfer Flows",
+            "provider": "Microsoft.AzureDataTransfer",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/disableTransfer/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/enableTransfer/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureDataTransfer/messagingTransferFlows/linkRemoteFlow/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 6,
+            "priority": 999
+          },
+          {
             "key": "pipelines",
             "name": "pipelines",
             "provider": "Microsoft.AzureDataTransfer",
@@ -90130,6 +90308,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.AzureDataTransfer/pipelines/approveTransferFlow/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.AzureDataTransfer/pipelines/connections/flows/list/action",
                     "type": "dataAction"
                   },
@@ -90147,6 +90329,10 @@
                   },
                   {
                     "action": "Microsoft.AzureDataTransfer/pipelines/listSchemas/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureDataTransfer/pipelines/listTransferFlows/action",
                     "type": "action"
                   },
                   {
@@ -90176,12 +90362,73 @@
                   {
                     "action": "Microsoft.AzureDataTransfer/pipelines/rejectConnection/action",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureDataTransfer/pipelines/rejectTransferFlow/action",
+                    "type": "action"
                   }
                 ],
                 "hasDataActions": true
               }
             ],
-            "totalOps": 19,
+            "totalOps": 22,
+            "priority": 999
+          },
+          {
+            "key": "storageTransferFlows",
+            "name": "storage Transfer Flows",
+            "provider": "Microsoft.AzureDataTransfer",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/disableTransfer/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/enableTransfer/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureDataTransfer/storageTransferFlows/linkRemoteFlow/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 6,
             "priority": 999
           }
         ]
@@ -91376,6 +91623,45 @@
             "priority": 999
           },
           {
+            "key": "capacityLeases",
+            "name": "capacity Leases",
+            "provider": "Microsoft.BareMetal",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.BareMetal/capacityLeases/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.BareMetal/capacityLeases/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.BareMetal/capacityLeases/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 3,
+            "priority": 999
+          },
+          {
             "key": "consoleConnections",
             "name": "console Connections",
             "provider": "Microsoft.BareMetal",
@@ -91444,6 +91730,45 @@
                 "ops": [
                   {
                     "action": "Microsoft.BareMetal/crayServers/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 3,
+            "priority": 999
+          },
+          {
+            "key": "hostLeases",
+            "name": "host Leases",
+            "provider": "Microsoft.BareMetal",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.BareMetal/hostLeases/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.BareMetal/hostLeases/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.BareMetal/hostLeases/delete",
                     "type": "action"
                   }
                 ],
@@ -95281,6 +95606,10 @@
                 "label": "Action",
                 "ops": [
                   {
+                    "action": "Microsoft.ConfidentialLedger/ledgers/backup/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ConfidentialLedger/ledgers/filesExport/action",
                     "type": "action"
                   }
@@ -95288,7 +95617,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 6,
+            "totalOps": 7,
             "priority": 999
           }
         ]
@@ -97592,6 +97921,95 @@
         "namespace": "Microsoft.DataMigration",
         "displayName": "DataMigration",
         "types": [
+          {
+            "key": "databaseMigrationServices",
+            "name": "database Migration Services",
+            "provider": "Microsoft.DataMigration",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/databaseStatuses/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/schemaStatuses/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/tableStatuses/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/discoverDatabaseObjects/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/checkConnectivity/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/discover/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/migrations/start/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.DataMigration/databaseMigrationServices/testConnectivity/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 14,
+            "priority": 999
+          },
           {
             "key": "databaseMigrations",
             "name": "database Migrations",
@@ -100798,6 +101216,49 @@
             "priority": 999
           },
           {
+            "key": "capacitySlices",
+            "name": "capacity Slices",
+            "provider": "Microsoft.Edge",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.Edge/capacitySlices/internalCapacitySlices/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Edge/capacitySlices/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.Edge/capacitySlices/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.Edge/capacitySlices/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 4,
+            "priority": 999
+          },
+          {
             "key": "configTemplates",
             "name": "config Templates",
             "provider": "Microsoft.Edge",
@@ -101263,6 +101724,45 @@
               }
             ],
             "totalOps": 19,
+            "priority": 999
+          },
+          {
+            "key": "delegatedCapacityPools",
+            "name": "delegated Capacity Pools",
+            "provider": "Microsoft.Edge",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.Edge/delegatedCapacityPools/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.Edge/delegatedCapacityPools/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.Edge/delegatedCapacityPools/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 3,
             "priority": 999
           },
           {
@@ -103417,6 +103917,90 @@
         ]
       },
       {
+        "namespace": "Microsoft.FoundryLocal",
+        "displayName": "FoundryLocal",
+        "types": [
+          {
+            "key": "modelDeployments",
+            "name": "model Deployments",
+            "provider": "Microsoft.FoundryLocal",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/modelDeployments/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/modelDeployments/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/modelDeployments/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 3,
+            "priority": 999
+          },
+          {
+            "key": "models",
+            "name": "models",
+            "provider": "Microsoft.FoundryLocal",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/models/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/models/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/models/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 3,
+            "priority": 999
+          }
+        ]
+      },
+      {
         "namespace": "Microsoft.GCPConnector",
         "displayName": "GCPConnector",
         "types": [
@@ -104645,6 +105229,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.HealthBot/healthBots/AIActions/EAndM/Process/Action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.HealthBot/healthBots/AIActions/EBMcalc/Process/Action",
                     "type": "dataAction"
                   },
@@ -104712,7 +105300,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 79,
+            "totalOps": 80,
             "priority": 999
           }
         ]
@@ -105432,12 +106020,16 @@
                   {
                     "action": "Microsoft.HorizonDb/clusters/privateEndpointConnectionProxies/validate/action",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.HorizonDb/clusters/privateEndpointConnectionsApproval/action",
+                    "type": "action"
                   }
                 ],
                 "hasDataActions": false
               }
             ],
-            "totalOps": 37,
+            "totalOps": 38,
             "priority": 999
           },
           {
@@ -112262,6 +112854,45 @@
             ],
             "totalOps": 3,
             "priority": 999
+          },
+          {
+            "key": "PodConnections",
+            "name": "Pod Connections",
+            "provider": "Microsoft.Nutanix",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.Nutanix/PodConnections/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.Nutanix/PodConnections/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.Nutanix/PodConnections/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 3,
+            "priority": 999
           }
         ]
       },
@@ -114049,14 +114680,22 @@
                 "label": "Action",
                 "ops": [
                   {
+                    "action": "Microsoft.Pki/pkis/certificateAuthorities/revoke/action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.Pki/pkis/enrollmentPolicies/enroll/action",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.Pki/pkis/enrollmentPolicies/intermediateEnroll/action",
                     "type": "dataAction"
                   }
                 ],
                 "hasDataActions": true
               }
             ],
-            "totalOps": 10,
+            "totalOps": 12,
             "priority": 999
           }
         ]
@@ -116271,6 +116910,83 @@
             "priority": 999
           },
           {
+            "key": "resourceSubscriptionsHubs",
+            "name": "resource Subscriptions Hubs",
+            "provider": "Microsoft.ResourceNotifications",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/rollouts/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/snapshots/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/rollouts/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/rollouts/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceNotifications/resourceSubscriptionsHubs/releases/cancel/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 11,
+            "priority": 999
+          },
+          {
             "key": "systemTopics",
             "name": "system Topics",
             "provider": "Microsoft.ResourceNotifications",
@@ -116714,11 +117430,75 @@
                 "label": "Action",
                 "ops": [
                   {
+                    "action": "Microsoft.Scom/managedInstances/getManagedGateways/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/getManagedGatewaysHealthSummary/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/getMonitoredResources/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/getMonitoredResourcesHealthSummary/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/getResourceHealthStatusSummary/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/getResourcesList/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/getResourceSummary/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Scom/managedInstances/linkLogAnalytics/action",
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Scom/managedInstances/linkLogAnalyticsWorkspace/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/linkManagedGrafana/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/offboardGateway/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/offboardManagedGateway/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/offboardMonitoredResource/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/onboardGateway/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/onboardManagedGateway/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/patchManagementServers/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Scom/managedInstances/patchServers/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/setManagementServerCount/action",
                     "type": "action"
                   },
                   {
@@ -116730,14 +117510,26 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Scom/managedInstances/unlinkLogAnalyticsWorkspace/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/unlinkManagedGrafana/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Scom/managedInstances/updateLogAnalytics/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Scom/managedInstances/updateLogAnalyticsWorkspace/action",
                     "type": "action"
                   }
                 ],
                 "hasDataActions": false
               }
             ],
-            "totalOps": 14,
+            "totalOps": 33,
             "priority": 999
           }
         ]
@@ -118937,6 +119729,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.SupercomputerInfrastructure/supercomputers/scaleOutNetworks/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.SupercomputerInfrastructure/supercomputers/switches/read",
                     "type": "action"
                   }
@@ -118986,7 +119782,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 15,
+            "totalOps": 16,
             "priority": 999
           }
         ]
@@ -121338,7 +122134,7 @@
         ]
       }
     ],
-    "totalTypes": 742,
-    "totalOps": 4849
+    "totalTypes": 753,
+    "totalOps": 4936
   }
 ]

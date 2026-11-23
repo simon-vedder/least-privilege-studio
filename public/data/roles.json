@@ -1,5 +1,25 @@
 [
   {
+    "name": "A365 Content Safety Policy Operator",
+    "id": "76c40f53-2c1e-4841-aeb5-e870be0528ba",
+    "description": "Manage Responsible AI policies and reusable Rego resources, and evaluate content through Azure AI Content Safety. Does not grant account key access or account management.",
+    "actions": [
+      "Microsoft.CognitiveServices/accounts/read",
+      "Microsoft.CognitiveServices/accounts/raiRegos/read",
+      "Microsoft.CognitiveServices/accounts/raiRegos/write",
+      "Microsoft.CognitiveServices/accounts/raiRegos/delete",
+      "Microsoft.CognitiveServices/accounts/raiPolicies/read",
+      "Microsoft.CognitiveServices/accounts/raiPolicies/write",
+      "Microsoft.CognitiveServices/accounts/raiPolicies/delete"
+    ],
+    "notActions": [],
+    "dataActions": [
+      "Microsoft.CognitiveServices/accounts/ContentSafety/unifiedModerate/action"
+    ],
+    "notDataActions": [],
+    "_estimatedActions": 7
+  },
+  {
     "name": "A365 Gateway Policy Operator",
     "id": "849de3f8-3686-489c-bd02-732984d0c145",
     "description": "Read Azure API Management services and update asset's access state according to A365 policies.",
@@ -11,12 +31,13 @@
       "Microsoft.ApiManagement/service/workspaces/toolServers/write",
       "Microsoft.ApiManagement/aigateways/read",
       "Microsoft.ApiManagement/aigateways/workspaces/toolServers/read",
-      "Microsoft.ApiManagement/aigateways/workspaces/toolServers/write"
+      "Microsoft.ApiManagement/aigateways/workspaces/toolServers/write",
+      "Microsoft.Authorization/roleAssignments/read"
     ],
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 8
+    "_estimatedActions": 9
   },
   {
     "name": "Access Review Operator Service Role",
@@ -1295,12 +1316,15 @@
       "Microsoft.BareMetal/peeringSettings/read",
       "Microsoft.Resources/subscriptions/resourcegroups/read",
       "Microsoft.Authorization/roleAssignments/read",
+      "Microsoft.Network/routeTables/write",
+      "Microsoft.Network/routeTables/delete",
+      "Microsoft.Network/routeTables/read",
       "Microsoft.Authorization/roleAssignments/delete"
     ],
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 21
+    "_estimatedActions": 24
   },
   {
     "name": "AVS Orchestrator Role",
@@ -13927,6 +13951,18 @@
     "_estimatedActions": 73
   },
   {
+    "name": "EBM Calc Data User",
+    "id": "bc578a8a-7f30-4777-bc46-55f9058a8388",
+    "description": "Process health data in EBM Calc service API",
+    "actions": [],
+    "notActions": [],
+    "dataActions": [
+      "Microsoft.HealthBot/healthBots/AIActions/EBMcalc/Process/Action"
+    ],
+    "notDataActions": [],
+    "_estimatedActions": 0
+  },
+  {
     "name": "Edge Management Copilot User",
     "id": "53e48117-a530-4075-bcbe-d91913e3bdb8",
     "description": "Enables users access to Edge Management Copilot.",
@@ -21198,6 +21234,8 @@
     "actions": [
       "Microsoft.Sql/servers/read",
       "Microsoft.Sql/servers/write",
+      "Microsoft.Sql/servers/administrators/read",
+      "Microsoft.Sql/servers/administrators/write",
       "Microsoft.Sql/servers/databases/read",
       "Microsoft.Sql/servers/databases/write",
       "Microsoft.Sql/servers/databases/delete",
@@ -21225,7 +21263,7 @@
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 25
+    "_estimatedActions": 27
   },
   {
     "name": "SqlMI Migration Role",
@@ -21234,6 +21272,8 @@
     "actions": [
       "Microsoft.Sql/managedInstances/read",
       "Microsoft.Sql/managedInstances/write",
+      "Microsoft.Sql/managedInstances/administrators/read",
+      "Microsoft.Sql/managedInstances/administrators/write",
       "Microsoft.Sql/managedInstances/databases/read",
       "Microsoft.Sql/managedInstances/databases/write",
       "Microsoft.Sql/managedInstances/databases/delete",
@@ -21267,7 +21307,7 @@
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 31
+    "_estimatedActions": 33
   },
   {
     "name": "SqlVM Migration Role",
@@ -22378,22 +22418,11 @@
     "name": "Virtual Enclave Owner Role",
     "id": "1abf4029-2200-4343-800c-e4c4c01eddbd",
     "description": "Virtual Enclave Owner Role to access the resources of Microsoft.Mission stored with RPSAAS.",
-    "actions": [
-      "Microsoft.Mission/Locations/OperationStatuses/read",
-      "Microsoft.Mission/Locations/OperationStatuses/write",
-      "Microsoft.Mission/Operations/read",
-      "Microsoft.Mission/virtualEnclaves/read",
-      "Microsoft.Mission/virtualEnclaves/write",
-      "Microsoft.Mission/virtualEnclaves/delete",
-      "Microsoft.Mission/virtualEnclaves/workloads/read",
-      "Microsoft.Mission/virtualEnclaves/workloads/write",
-      "Microsoft.Mission/virtualEnclaves/workloads/delete",
-      "Microsoft.Mission/communities/read"
-    ],
+    "actions": [],
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 10
+    "_estimatedActions": 0
   },
   {
     "name": "Virtual Machine Administrator Login",
