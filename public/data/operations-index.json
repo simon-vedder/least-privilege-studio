@@ -9388,6 +9388,10 @@
     "description": "This action triggers the failover commit operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version."
   },
   {
+    "action": "Microsoft.AzureResilienceManagement/recoveryPlans/fetchRecoveryPoints/action",
+    "description": "Fetches the recovery point selected for each selected recovery resource using the effective recovery point policy. Request policy overrides apply only to this request and do not modify saved profiles. The final result of the long-running operation contains the selected recovery points."
+  },
+  {
     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/finalize/action",
     "description": "This action finalizes the recovery orchestration plan, ensuring all necessary configurations are in place. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version."
   },
@@ -9440,6 +9444,10 @@
     "description": "This action triggers the reprotect operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version."
   },
   {
+    "action": "Microsoft.AzureResilienceManagement/recoveryPlans/restore/action",
+    "description": "Starts a restore job for the selected included recovery resources. Omitted request content selects all included resources using policy defaults. Recovery point selections and policy overrides apply only to this request and do not modify saved profiles."
+  },
+  {
     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/testFailover/action",
     "description": "This action triggers the test failover operation on the recovery orchestration plan for the qualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version."
   },
@@ -9466,6 +9474,10 @@
   {
     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForReprotect/action",
     "description": "This action checks if the recovery orchestration plan is eligible for reprotect operation, ensuring it meets the necessary criteria and provides a list of qualified and unqualified resources. Deprecated: API versions 2025-02-01-preview through 2026-08-31-preview are deprecated. Use 2026-09-30-preview or a later supported API version."
+  },
+  {
+    "action": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForRestore/action",
+    "description": "Starts a job to validate restore readiness for the selected included recovery resources. Returns a job acknowledgement, not qualification results. Readiness failures are reported through the job, task, and job resource error details. Omitted request content selects all included resources using policy defaults; request overrides do not modify saved profiles."
   },
   {
     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForTestFailover/action",
@@ -13638,6 +13650,18 @@
   {
     "action": "Microsoft.CloudHealth/healthmodels/getRecommendedSignals/action",
     "description": "Get recommended signal configurations for a given Azure resource type"
+  },
+  {
+    "action": "Microsoft.CloudHealth/healthmodels/managedPrivateEndpoints/delete",
+    "description": "Delete a managed private endpoint and asynchronously clean up its model-owned connection."
+  },
+  {
+    "action": "Microsoft.CloudHealth/healthmodels/managedPrivateEndpoints/read",
+    "description": "List the managed private endpoints owned by a health model."
+  },
+  {
+    "action": "Microsoft.CloudHealth/healthmodels/managedPrivateEndpoints/write",
+    "description": "Create a managed private endpoint. Repeating the same request for the same resource is idempotent and does not allocate another endpoint. Changing an immutable property returns a descriptive 400 error. Provisioning can complete before the target owner approves the connection."
   },
   {
     "action": "Microsoft.CloudHealth/healthmodels/read",
@@ -21808,6 +21832,54 @@
     "description": "Creates a new virtual machine or updates an existing virtual machine"
   },
   {
+    "action": "Microsoft.Compute/workloadSpaces/capabilities/delete",
+    "description": "Disables and deletes the capability"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/capabilities/read",
+    "description": "Get the properties of a capability in a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/capabilities/write",
+    "description": "Creates a new capability or updates an existing capability in a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/delete",
+    "description": "Deletes the workload space and its owned resources"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/read",
+    "description": "Get the properties of a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/delete",
+    "description": "Deletes the runtime binding without deleting customer-owned referenced resources"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/read",
+    "description": "Get the properties of a runtime binding in a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/write",
+    "description": "Creates a new runtime binding or updates an existing runtime binding in a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/delete",
+    "description": "Deletes the runtime link without deleting its runtime bindings"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/read",
+    "description": "Get the properties of a runtime link in a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/write",
+    "description": "Creates a new runtime link or updates an existing runtime link in a workload space"
+  },
+  {
+    "action": "Microsoft.Compute/workloadSpaces/write",
+    "description": "Creates a new workload space or updates an existing workload space"
+  },
+  {
     "action": "Microsoft.ComputeSchedule/associatedOccurrences/read",
     "description": "List OccurrenceExtensionResource resources by parent"
   },
@@ -25684,6 +25756,10 @@
     "description": "List fleet credentials"
   },
   {
+    "action": "Microsoft.ContainerService/fleets/listMemberCredentials/action",
+    "description": "List fleet member credentials"
+  },
+  {
     "action": "Microsoft.ContainerService/fleets/livez/autoregister-completion/read",
     "description": "Reads autoregister-completion"
   },
@@ -25766,6 +25842,14 @@
   {
     "action": "Microsoft.ContainerService/fleets/managedNamespaces/delete",
     "description": "Delete a fleet managed namespace"
+  },
+  {
+    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listCredentials/action",
+    "description": "List fleet managed namespace credentials"
+  },
+  {
+    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listMemberCredentials/action",
+    "description": "List fleet managed namespace member credentials"
   },
   {
     "action": "Microsoft.ContainerService/fleets/managedNamespaces/read",
@@ -35593,7 +35677,7 @@
   },
   {
     "action": "Microsoft.DigitalAssets/zkpRollups/partitions/write",
-    "description": "Create a Partition"
+    "description": "Creates or replaces a partition."
   },
   {
     "action": "Microsoft.DigitalAssets/zkpRollups/read",
@@ -35601,7 +35685,7 @@
   },
   {
     "action": "Microsoft.DigitalAssets/zkpRollups/write",
-    "description": "Create a ZkpRollup"
+    "description": "Creates or replaces a ZKP rollup."
   },
   {
     "action": "Microsoft.DigitalTwins/digitalTwinsInstances/PrivateEndpointConnectionsApproval/action",
@@ -40638,30 +40722,6 @@
   {
     "action": "Microsoft.FluidRelay/fluidRelayServers/write",
     "description": "write fluidRelayServers"
-  },
-  {
-    "action": "Microsoft.FoundryLocal/modelDeployments/delete",
-    "description": "Delete a ModelDeployment"
-  },
-  {
-    "action": "Microsoft.FoundryLocal/modelDeployments/read",
-    "description": "List ModelDeployment resources by subscription ID"
-  },
-  {
-    "action": "Microsoft.FoundryLocal/modelDeployments/write",
-    "description": "Create a ModelDeployment"
-  },
-  {
-    "action": "Microsoft.FoundryLocal/models/delete",
-    "description": "Delete a Model"
-  },
-  {
-    "action": "Microsoft.FoundryLocal/models/read",
-    "description": "List Model resources by subscription ID"
-  },
-  {
-    "action": "Microsoft.FoundryLocal/models/write",
-    "description": "Create a Model"
   },
   {
     "action": "Microsoft.GCPConnector/providerPermissions/read",
@@ -57784,6 +57844,10 @@
     "description": "Deletes a virtual network"
   },
   {
+    "action": "Microsoft.Network/virtualNetworks/getAdminNsgInfo/action",
+    "description": "Gets Admin Network Security Group information for a virtual network"
+  },
+  {
     "action": "Microsoft.Network/virtualNetworks/join/action",
     "description": "Joins a virtual network. Not Alertable."
   },
@@ -57970,6 +58034,10 @@
   {
     "action": "Microsoft.Network/virtualNetworks/taggedTrafficConsumers/write",
     "description": "Creates a Tagged Traffic Consumer or updates an existing Tagged Traffic Consumer"
+  },
+  {
+    "action": "Microsoft.Network/virtualNetworks/updateAdminNsgReference/action",
+    "description": "Updates the Admin Network Security Group reference for a virtual network"
   },
   {
     "action": "Microsoft.Network/virtualNetworks/virtualMachines/read",
@@ -65393,7 +65461,7 @@
   },
   {
     "action": "Microsoft.RecoveryServices/Vaults/backupResourceGuardProxies/read",
-    "description": "Get the list of ResourceGuard proxies for a resource"
+    "description": "Get ResourceGuard proxy operation gets an object representing the Azure resource of type 'ResourceGuard proxy'"
   },
   {
     "action": "Microsoft.RecoveryServices/Vaults/backupResourceGuardProxies/unlockDelete/action",
@@ -66598,6 +66666,198 @@
   {
     "action": "Microsoft.ResourceIntelligence/generateQuery/read",
     "description": "Generates ARG query for a given user prompt."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/artifacts/read",
+    "description": "Lists the artifacts produced by the specified item for a discovery agent. Each entry carries its content in `properties.file`. Because artifact content is inlined and the response is bounded by the ARM payload limit, `fileId` selects the single artifact to return."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/delete",
+    "description": "Deletes a conversation."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/listItems/action",
+    "description": "Lists the items (messages, tool calls, tool outputs) of a conversation using standard pagination."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/read",
+    "description": "Lists conversations for a discovery agent."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/write",
+    "description": "Creates or updates a conversation."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/delete",
+    "description": "Deletes a discovery agent."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/execute/action",
+    "description": "Creates a new run for the discovery agent."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/read",
+    "description": "Lists discovery agents in a subscription."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/responses/delete",
+    "description": "Deletes a response."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/responses/listItems/action",
+    "description": "Lists the input and output items of a response using standard pagination."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/responses/read",
+    "description": "Lists responses for a discovery agent, optionally filtered by conversation."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/responses/write",
+    "description": "Creates or updates a response. The response runs synchronously; poll GET for `status`."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/threads/execute/action",
+    "description": "Creates a new run for the thread."
+  },
+  {
+    "action": "Microsoft.ResourceMover/discoveryAgents/write",
+    "description": "Creates or updates a discovery agent."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/delete",
+    "description": "Deletes a move project."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/discover/action",
+    "description": "Initiates discovery of Azure resources within the specified scope. Always asynchronous: the\nservice returns 202 Accepted with polling headers, and the polling endpoint returns 204\nNo Content when the operation completes successfully. Track progress and the resulting\nfindings via the corresponding `DiscoveryRun` child resource."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/discoveryRuns/delete",
+    "description": "Deletes a discovery run. A run that is still in progress (provisioningState=Creating/Updating)\ncannot be deleted and is rejected with 409 OperationInProgress."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/discoveryRuns/read",
+    "description": "Lists discovery runs for a move project."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/exportApplicationsCsv/action",
+    "description": "Exports move applications and all of their members to a CSV file. The optional OData filter\nuses the same allow-list as `MoveApplications.listByParent`: `applicationType`,\n`discoveryRunId`, and `status`. Unsupported expressions are rejected with 400 InvalidFilter.\nRequests above the limit of 10 live staged export files are rejected with 429\nTooManyStagedFiles until an existing file expires."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/exportApplicationsWorkbook/action",
+    "description": "Exports move applications and all of their members to an XLSX workbook in Blob Storage.\nThe optional JSON body contains an OData filter. Admission returns an empty 202 with polling\nheaders; fileName, rowCount, exceedsImportLimit, and expiresOn are available only in the\nterminal operation output. Exchange the completed fileName using the shared getDownloadUri\naction to download workbook bytes from Blob Storage. The optional OData filter\nuses the same allow-list as `MoveApplications.listByParent`: `applicationType`,\n`discoveryRunId`, and `status`. Unsupported expressions are rejected with 400 InvalidFilter.\nRequests above the limit of 10 live staged export files are rejected with 429\nTooManyStagedFiles until an existing file expires. Errors use the standard ARM ErrorResponse;\nthrottled responses include Retry-After."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/getCsvDownloadUri/action",
+    "description": "Creates a fresh, short-lived, read-only URI for an exported applications CSV file. Invalid or\ncross-project file names are rejected with 400 InvalidFileName. Missing or expired files are\nrejected with 404 DownloadNotFound. The download URI expires after 60 minutes."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/getCsvUploadUri/action",
+    "description": "Creates a short-lived, create-only URI for staging an applications CSV file. The project may\nhave at most 10 live staged import files. Requests above that limit are rejected with 429\nTooManyStagedFiles until an existing file expires. The upload URI expires after 15 minutes."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/getDownloadUri/action",
+    "description": "Creates a fresh, short-lived, read-only URI for an exported applications discovery workbook or a\nmove-plan XLSX workbook in Blob Storage. This JSON action returns a SAS URI, not workbook\nbytes; download the file directly from Blob Storage. Invalid or cross-project file names are rejected with 400\nInvalidFileName. Missing or expired files are rejected with 404 DownloadNotFound. The download\nURI expires after 60 minutes. Failures use the standard ARM ErrorResponse."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/getWorkbookUploadUri/action",
+    "description": "Creates a short-lived, create-only SAS URI for staging an applications XLSX workbook in Blob Storage.\nUpload workbook bytes directly to that URI using the service-issued .xlsx file name before invoking\n`importApplicationsWorkbook`; this JSON action does not receive workbook bytes. The project may\nhave at most 10 live staged import files. Requests above that limit are rejected with 429\nTooManyStagedFiles until an existing file expires. The upload URI expires after 15 minutes.\nFailures use the standard ARM ErrorResponse; retry throttled requests after the Retry-After delay."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/importApplicationsCsv/action",
+    "description": "Imports move applications from a staged CSV file. The service validates the project-bound file\nname and uploaded content before accepting the operation. Preflight rejects a missing upload\nwith 404 UploadNotFound, a file over 25 MB with 413 CsvTooLarge, and unsupported content\nencoding with 400 InvalidContentEncoding. A concurrent live import is rejected with 409\nImportAlreadyInProgress. Terminal ValidationFailed errors apply no changes and include up to\n1000 details; terminal ApplyFailed errors may leave previously committed changes in place."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/importApplicationsWorkbook/action",
+    "description": "Imports move applications from an XLSX workbook already uploaded to Blob Storage using\n`getWorkbookUploadUri`. Supply only the service-issued fileName in JSON, not multipart content\nor workbook bytes. Admission returns an empty 202 with polling headers; successful completion\nreturns 204 with no content. Invalid workbooks are rejected with 400, unauthorized access\nwith 403, missing uploads with 404, concurrent\nimports with 409, oversized workbooks with 413, throttling with 429, and temporary service\nunavailability with 503. Retry-After indicates the delay for retryable responses. Asynchronous\nvalidation can fail with `ValidationFailed` and `DependencyCycleDetected` details, including\nfor draft applications. Dependencies outside an application are nonblocking warnings."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/delete",
+    "description": "Deletes a move application."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/members/delete",
+    "description": "Removes a move application member, detaching the MoveResource from this application. The underlying MoveResource is not deleted."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/members/read",
+    "description": "Lists members of a move application."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/members/write",
+    "description": "Creates or replaces a move application member, assigning a MoveResource to this application."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/read",
+    "description": "Lists move applications for a move project."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/write",
+    "description": "Creates or updates a move application. Setting status to `Finalized` is rejected with 400\n`InvalidField` if the application dependency graph contains a cycle or self-dependency."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/abort/action",
+    "description": "Aborts an in-progress batch move. Always asynchronous: the service returns 202 Accepted with\npolling headers, and the polling endpoint returns 204 No Content when the operation completes\nsuccessfully."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/delete",
+    "description": "Deletes a move batch."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/discard/action",
+    "description": "Discards the results of the batch move. Always asynchronous: the service returns 202 Accepted\nwith polling headers, and the polling endpoint returns 204 No Content when the operation\ncompletes successfully."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/exportMovePlan/action",
+    "description": "Exports the batch's move plan as a four-sheet XLSX workbook (Summary, Validations, Resources,\nAppendix). Always asynchronous: the service returns 202 Accepted with polling headers and an\nempty body; the terminal operation status carries `output.{ fileName, expiresOn }` (modeled as\nthe final 200 response). The workbook is downloaded by exchanging `fileName` via\n`getDownloadUri`. Rejected with 409 when no plan exists yet for the batch, and with 413 when\nthe plan exceeds the maximum exportable size."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/exportMovePlanCsv/action",
+    "description": "Exports the batch's move plan as a human-readable, multi-section CSV report. Always\nasynchronous: the service returns 202 Accepted with polling headers, and the terminal\noperation status carries `output.{ fileName, rowCount, exceedsImportLimit, expiresOn }`.\nRejected with 409 when no plan exists yet for the batch."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/finalize/action",
+    "description": "Finalizes the move batch after a successful move. Always asynchronous: the service returns\n202 Accepted with polling headers, and the polling endpoint returns 204 No Content when the\noperation completes successfully."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/delete",
+    "description": "Deletes a move action."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/read",
+    "description": "Lists move actions for a move batch."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/write",
+    "description": "Creates or updates a move action."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/prepare/action",
+    "description": "Prepares the move batch for the move. Always asynchronous: the service returns 202 Accepted\nwith polling headers, and the polling endpoint returns 204 No Content when the operation\ncompletes successfully."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/read",
+    "description": "Lists move batches for a move project."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/test/action",
+    "description": "Tests the batch move without committing it. Always asynchronous: the service returns 202\nAccepted with polling headers, and the polling endpoint returns 204 No Content when the\noperation completes successfully."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/write",
+    "description": "Creates or updates a move batch."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/read",
+    "description": "Lists move projects in a subscription."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/workbookImportOperations/read",
+    "description": "Lists recent workbook import operations for a move project, ordered from newest to oldest. Records\nremain available until their staged files expire. Before returning a non-terminal record, the\nservice reconciles it with the live workflow so an abandoned import is surfaced as failed."
+  },
+  {
+    "action": "Microsoft.ResourceMover/moveProjects/write",
+    "description": "Creates or updates a move project."
   },
   {
     "action": "Microsoft.ResourceNotifications/resourceSubscriptions/delete",
@@ -70456,8 +70716,16 @@
     "description": "List Product Download Options of a Software Perpetual Product"
   },
   {
+    "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/processActivationUnitsOffset/action",
+    "description": "Support operation to increase activation count for an eligible software perpetual product key"
+  },
+  {
     "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/read",
     "description": "List Product Keys of a software perpetual product"
+  },
+  {
+    "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/replaceKey/action",
+    "description": "Support operation to replace an eligible product key of a software perpetual product"
   },
   {
     "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/showFullKey/action",

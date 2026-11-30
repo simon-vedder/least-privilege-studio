@@ -3408,6 +3408,81 @@
             ],
             "totalOps": 4,
             "priority": 999
+          },
+          {
+            "key": "workloadSpaces",
+            "name": "workload Spaces",
+            "provider": "Microsoft.Compute",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/capabilities/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/capabilities/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/capabilities/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/runtimeBindings/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Compute/workloadSpaces/runtimeLinks/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 12,
+            "priority": 999
           }
         ]
       },
@@ -4126,8 +4201,8 @@
         ]
       }
     ],
-    "totalTypes": 54,
-    "totalOps": 618
+    "totalTypes": 55,
+    "totalOps": 630
   },
   {
     "name": "Networking",
@@ -6927,6 +7002,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Network/virtualNetworks/getAdminNsgInfo/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Network/virtualNetworks/join/action",
                     "type": "action"
                   },
@@ -7009,12 +7088,16 @@
                   {
                     "action": "Microsoft.Network/virtualNetworks/taggedTrafficConsumers/validate/action",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Network/virtualNetworks/updateAdminNsgReference/action",
+                    "type": "action"
                   }
                 ],
                 "hasDataActions": false
               }
             ],
-            "totalOps": 59,
+            "totalOps": 61,
             "priority": 1
           },
           {
@@ -14556,7 +14639,7 @@
       }
     ],
     "totalTypes": 149,
-    "totalOps": 1559
+    "totalOps": 1561
   },
   {
     "name": "Storage",
@@ -39149,6 +39232,18 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.ContainerService/fleets/listMemberCredentials/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listCredentials/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ContainerService/fleets/managedNamespaces/listMemberCredentials/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.ContainerService/fleets/members/authentication.k8s.io/userextras/impersonate/action",
                     "type": "dataAction"
                   },
@@ -39236,7 +39331,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 694,
+            "totalOps": 697,
             "priority": 999
           },
           {
@@ -41117,7 +41212,7 @@
       }
     ],
     "totalTypes": 30,
-    "totalOps": 2045
+    "totalOps": 2048
   },
   {
     "name": "Security",
@@ -91062,6 +91157,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.AzureResilienceManagement/recoveryPlans/fetchRecoveryPoints/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/finalize/action",
                     "type": "action"
                   },
@@ -91079,6 +91178,10 @@
                   },
                   {
                     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/reprotect/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.AzureResilienceManagement/recoveryPlans/restore/action",
                     "type": "action"
                   },
                   {
@@ -91110,6 +91213,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForRestore/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.AzureResilienceManagement/recoveryPlans/validateForTestFailover/action",
                     "type": "action"
                   },
@@ -91121,7 +91228,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 27,
+            "totalOps": 30,
             "priority": 999
           },
           {
@@ -94574,6 +94681,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.CloudHealth/healthmodels/managedPrivateEndpoints/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.CloudHealth/healthmodels/read",
                     "type": "action"
                   },
@@ -94601,6 +94712,10 @@
                   },
                   {
                     "action": "Microsoft.CloudHealth/healthmodels/entities/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.CloudHealth/healthmodels/managedPrivateEndpoints/write",
                     "type": "action"
                   },
                   {
@@ -94635,6 +94750,10 @@
                   },
                   {
                     "action": "Microsoft.CloudHealth/healthmodels/entities/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.CloudHealth/healthmodels/managedPrivateEndpoints/delete",
                     "type": "action"
                   },
                   {
@@ -94683,7 +94802,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 25,
+            "totalOps": 28,
             "priority": 999
           }
         ]
@@ -103912,90 +104031,6 @@
               }
             ],
             "totalOps": 12,
-            "priority": 999
-          }
-        ]
-      },
-      {
-        "namespace": "Microsoft.FoundryLocal",
-        "displayName": "FoundryLocal",
-        "types": [
-          {
-            "key": "modelDeployments",
-            "name": "model Deployments",
-            "provider": "Microsoft.FoundryLocal",
-            "actions": [
-              {
-                "label": "Read",
-                "ops": [
-                  {
-                    "action": "Microsoft.FoundryLocal/modelDeployments/read",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Write",
-                "ops": [
-                  {
-                    "action": "Microsoft.FoundryLocal/modelDeployments/write",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Delete",
-                "ops": [
-                  {
-                    "action": "Microsoft.FoundryLocal/modelDeployments/delete",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              }
-            ],
-            "totalOps": 3,
-            "priority": 999
-          },
-          {
-            "key": "models",
-            "name": "models",
-            "provider": "Microsoft.FoundryLocal",
-            "actions": [
-              {
-                "label": "Read",
-                "ops": [
-                  {
-                    "action": "Microsoft.FoundryLocal/models/read",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Write",
-                "ops": [
-                  {
-                    "action": "Microsoft.FoundryLocal/models/write",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Delete",
-                "ops": [
-                  {
-                    "action": "Microsoft.FoundryLocal/models/delete",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              }
-            ],
-            "totalOps": 3,
             "priority": 999
           }
         ]
@@ -116869,6 +116904,270 @@
         ]
       },
       {
+        "namespace": "Microsoft.ResourceMover",
+        "displayName": "ResourceMover",
+        "types": [
+          {
+            "key": "discoveryAgents",
+            "name": "discovery Agents",
+            "provider": "Microsoft.ResourceMover",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/artifacts/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/responses/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/responses/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/responses/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/conversations/listItems/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/execute/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/responses/listItems/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/discoveryAgents/threads/execute/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 14,
+            "priority": 999
+          },
+          {
+            "key": "moveProjects",
+            "name": "move Projects",
+            "provider": "Microsoft.ResourceMover",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/discoveryRuns/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/members/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/workbookImportOperations/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/members/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/discoveryRuns/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveApplications/members/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/discover/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/exportApplicationsCsv/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/exportApplicationsWorkbook/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/getCsvDownloadUri/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/getCsvUploadUri/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/getDownloadUri/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/getWorkbookUploadUri/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/importApplicationsCsv/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/importApplicationsWorkbook/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/abort/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/discard/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/exportMovePlan/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/exportMovePlanCsv/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/finalize/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/prepare/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.ResourceMover/moveProjects/moveBatches/test/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 34,
+            "priority": 999
+          }
+        ]
+      },
+      {
         "namespace": "Microsoft.ResourceNotifications",
         "displayName": "ResourceNotifications",
         "types": [
@@ -119068,6 +119367,14 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/processActivationUnitsOffset/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/replaceKey/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.SoftwarePlan/softwarePerpetualProducts/productKeys/showFullKey/action",
                     "type": "action"
                   }
@@ -119075,7 +119382,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 8,
+            "totalOps": 10,
             "priority": 999
           },
           {
@@ -122135,6 +122442,6 @@
       }
     ],
     "totalTypes": 753,
-    "totalOps": 4936
+    "totalOps": 4986
   }
 ]
