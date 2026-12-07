@@ -3429,10 +3429,7 @@
     "id": "1981f584-96e9-4a6f-95b0-f522373f8fae",
     "description": "Manage Tenant Governance, service principals, application role assignments, and permission grants through the approved Tenant Governance application.",
     "actions": [
-      "microsoft.directory/crossTenantAccessPolicy/basic/update",
       "microsoft.directory/crossTenantAccessPolicy/default/standard/read",
-      "microsoft.directory/crossTenantAccessPolicy/partners/create",
-      "microsoft.directory/crossTenantAccessPolicy/partners/delete",
       "microsoft.directory/crossTenantAccessPolicy/partners/standard/read",
       "microsoft.directory/crossTenantAccessPolicy/standard/read",
       "microsoft.directory/signInReports/allProperties/read",
@@ -3446,7 +3443,7 @@
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 22
+    "_estimatedActions": 19
   },
   {
     "name": "Tenant Governance Reader",

@@ -3916,6 +3916,10 @@
     "description": "Delete a SRE Agent Session"
   },
   {
+    "action": "Microsoft.App/agentSessions/deprovision/action",
+    "description": "Delete the sandbox and retain the SRE Agent Session"
+  },
+  {
     "action": "Microsoft.App/agentSessions/provision/action",
     "description": "Provision a new sandbox generation for a SRE Agent Session"
   },
@@ -11185,7 +11189,7 @@
   },
   {
     "action": "Microsoft.Billing/billingAccounts/departments/enrollmentAccounts/write",
-    "description": "Update an Enrollment Account"
+    "description": "Create an Enrollment Account"
   },
   {
     "action": "Microsoft.Billing/billingAccounts/departments/read",
@@ -11229,7 +11233,7 @@
   },
   {
     "action": "Microsoft.Billing/billingAccounts/enrollmentAccounts/write",
-    "description": "Update an Enrollment Account"
+    "description": "Delete an Enrollment Account"
   },
   {
     "action": "Microsoft.Billing/billingAccounts/invoiceSections/elevate/action",
@@ -13860,6 +13864,26 @@
     "description": "Update agent insights"
   },
   {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/admin/read",
+    "description": "Read agent sessions created by any caller in the project, in addition to agent_sessions/read"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/admin/write",
+    "description": "Update, cancel and delete agent sessions created by any caller in the project, in addition to agent_sessions/write or agent_sessions/delete"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/delete",
+    "description": "Delete agent sessions"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/read",
+    "description": "Get or list agent sessions, stream session events, and read session turns and items"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/write",
+    "description": "Create and update agent sessions, send messages and cancel turns"
+  },
+  {
     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/delete",
     "description": "Delete agents, threads, and messages"
   },
@@ -13868,16 +13892,40 @@
     "description": "Allows passing the x-ms-user-identity header to make agent requests on behalf of a specific end user for per-user session isolation."
   },
   {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/exec/action",
+    "description": "Execute commands in hosted agent session computes through one-shot or interactive exec"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/ports/read",
+    "description": "List and read exposed hosted agent session compute ports"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/ports/write",
+    "description": "Expose and unexpose hosted agent session compute ports"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/read",
+    "description": "Read hosted agent session computes, lifecycle and egress policies, and streamed logs"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/snapshots/read",
+    "description": "List and read snapshots of hosted agent session computes"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/snapshots/write",
+    "description": "Create and delete snapshots of hosted agent session computes"
+  },
+  {
+    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/write",
+    "description": "Update hosted agent session compute lifecycle policies"
+  },
+  {
     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/publish/action",
     "description": "Allow user to publish agents"
   },
   {
     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/read",
     "description": "Read agents, threads, and messages"
-  },
-  {
-    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/session/exec/action",
-    "description": "Open and control an interactive exec session in a hosted agent sandbox"
   },
   {
     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/state/disable/action",
@@ -13889,7 +13937,7 @@
   },
   {
     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/write",
-    "description": "Create update agents, threads, and messages"
+    "description": "Create or update agents, threads, and messages. Create responses and chat completions through the project OpenAI endpoint, including direct model invocation without an agent."
   },
   {
     "action": "Microsoft.CognitiveServices/accounts/AIServices/applications/invoke/action",
@@ -43144,6 +43192,10 @@
     "description": "Delete a Preset"
   },
   {
+    "action": "Microsoft.InfinityDB/accounts/presets/execute/action",
+    "description": "Runs the preset on an input and returns the model's output."
+  },
+  {
     "action": "Microsoft.InfinityDB/accounts/presets/read",
     "description": "List Preset resources by Account"
   },
@@ -58420,6 +58472,14 @@
     "description": "Get a list of edge clusters in the provided subscription."
   },
   {
+    "action": "Microsoft.NetworkCloud/edgeClusters/rotateCredential/action",
+    "description": "Rotate the specified edge cluster credential."
+  },
+  {
+    "action": "Microsoft.NetworkCloud/edgeClusters/scanRuntime/action",
+    "description": "Triggers the execution of a runtime protection scan to detect and remediate detected issues, in accordance with the edge cluster configuration."
+  },
+  {
     "action": "Microsoft.NetworkCloud/edgeClusters/write",
     "description": "Update the tags associated with the provided edge cluster."
   },
@@ -58954,18 +59014,6 @@
   {
     "action": "Microsoft.NotificationHubs/resourceTypes/read",
     "description": "Gets a list of the resource types for Notification Hubs"
-  },
-  {
-    "action": "Microsoft.Nutanix/Clusters/delete",
-    "description": "Delete operation"
-  },
-  {
-    "action": "Microsoft.Nutanix/Clusters/read",
-    "description": "Read operation"
-  },
-  {
-    "action": "Microsoft.Nutanix/Clusters/write",
-    "description": "Write operation"
   },
   {
     "action": "Microsoft.Nutanix/Interfaces/delete",

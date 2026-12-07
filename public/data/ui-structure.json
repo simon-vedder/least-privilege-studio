@@ -14107,9 +14107,23 @@
                   }
                 ],
                 "hasDataActions": false
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.NetworkCloud/edgeClusters/rotateCredential/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.NetworkCloud/edgeClusters/scanRuntime/action",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
               }
             ],
-            "totalOps": 6,
+            "totalOps": 8,
             "priority": 999
           },
           {
@@ -14639,7 +14653,7 @@
       }
     ],
     "totalTypes": 149,
-    "totalOps": 1561
+    "totalOps": 1563
   },
   {
     "name": "Storage",
@@ -26682,6 +26696,10 @@
                 "label": "Action",
                 "ops": [
                   {
+                    "action": "Microsoft.App/agentSessions/deprovision/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.App/agentSessions/provision/action",
                     "type": "action"
                   }
@@ -26689,7 +26707,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 4,
+            "totalOps": 5,
             "priority": 999
           },
           {
@@ -32178,7 +32196,7 @@
       }
     ],
     "totalTypes": 73,
-    "totalOps": 1808
+    "totalOps": 1809
   },
   {
     "name": "Containers",
@@ -46362,11 +46380,31 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/admin/read",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/read",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agentInsightMonitors/read",
                     "type": "dataAction"
                   },
                   {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agentInsights/read",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/ports/read",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/read",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/snapshots/read",
                     "type": "dataAction"
                   },
                   {
@@ -48876,11 +48914,31 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/admin/write",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/write",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agentInsightMonitors/write",
                     "type": "dataAction"
                   },
                   {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agentInsights/write",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/ports/write",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/snapshots/write",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/write",
                     "type": "dataAction"
                   },
                   {
@@ -50118,6 +50176,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agent_sessions/delete",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/delete",
                     "type": "dataAction"
                   },
@@ -51180,15 +51242,15 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/sessions/computes/exec/action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/endpoints/UserIdentityImpersonation/action",
                     "type": "dataAction"
                   },
                   {
                     "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/publish/action",
-                    "type": "dataAction"
-                  },
-                  {
-                    "action": "Microsoft.CognitiveServices/accounts/AIServices/agents/session/exec/action",
                     "type": "dataAction"
                   },
                   {
@@ -53091,7 +53153,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 1678,
+            "totalOps": 1689,
             "priority": 1
           },
           {
@@ -55074,7 +55136,7 @@
       }
     ],
     "totalTypes": 19,
-    "totalOps": 2109
+    "totalOps": 2120
   },
   {
     "name": "Monitor",
@@ -106955,12 +107017,16 @@
                   {
                     "action": "Microsoft.InfinityDB/accounts/integrations/listFiles/action",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.InfinityDB/accounts/presets/execute/action",
+                    "type": "action"
                   }
                 ],
                 "hasDataActions": false
               }
             ],
-            "totalOps": 22,
+            "totalOps": 23,
             "priority": 999
           },
           {
@@ -112773,45 +112839,6 @@
         "namespace": "Microsoft.Nutanix",
         "displayName": "Nutanix",
         "types": [
-          {
-            "key": "Clusters",
-            "name": "Clusters",
-            "provider": "Microsoft.Nutanix",
-            "actions": [
-              {
-                "label": "Read",
-                "ops": [
-                  {
-                    "action": "Microsoft.Nutanix/Clusters/read",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Write",
-                "ops": [
-                  {
-                    "action": "Microsoft.Nutanix/Clusters/write",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              },
-              {
-                "label": "Delete",
-                "ops": [
-                  {
-                    "action": "Microsoft.Nutanix/Clusters/delete",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
-              }
-            ],
-            "totalOps": 3,
-            "priority": 999
-          },
           {
             "key": "Interfaces",
             "name": "Interfaces",
@@ -122441,7 +122468,7 @@
         ]
       }
     ],
-    "totalTypes": 753,
-    "totalOps": 4986
+    "totalTypes": 752,
+    "totalOps": 4984
   }
 ]

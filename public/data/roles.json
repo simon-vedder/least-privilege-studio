@@ -3626,6 +3626,7 @@
       "microsoft.deviceregistry/namespaces/credentials/policies/read",
       "microsoft.deviceregistry/namespaces/certificateAuthorities/read",
       "microsoft.deviceregistry/namespaces/certificateAuthorities/certificatePolicies/read",
+      "Microsoft.DeviceRegistry/locations/asyncOperationStatuses/read",
       "microsoft.deviceupdate/updateinstances/read",
       "microsoft.devices/iothubs/certificates/*",
       "microsoft.devices/iothubs/read"
@@ -3636,7 +3637,7 @@
       "microsoft.devices/iothubs/devices/*"
     ],
     "notDataActions": [],
-    "_estimatedActions": 371
+    "_estimatedActions": 372
   },
   {
     "name": "Azure Device Registry Credentials Contributor",
@@ -10677,6 +10678,7 @@
       "Microsoft.Resources/subscriptions/operationresults/read",
       "Microsoft.Resources/subscriptions/resourceGroups/read",
       "Microsoft.Web/connectorGateways/read",
+      "Microsoft.Web/connectorGateways/generateTools/action",
       "Microsoft.Web/connectorGateways/connections/*",
       "Microsoft.Web/connectorGateways/customConnectors/*",
       "Microsoft.Web/connectorGateways/mcpserverconfigs/*",
@@ -10685,7 +10687,7 @@
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 164
+    "_estimatedActions": 165
   },
   {
     "name": "Connector Namespace Reader",
@@ -10742,6 +10744,26 @@
     ],
     "notDataActions": [],
     "_estimatedActions": 0
+  },
+  {
+    "name": "Container Apps Artifact Contributor",
+    "id": "6236a244-6661-41a1-bd9b-411633affa66",
+    "description": "Grants permission to create, update, and delete Container Apps Artifacts, but does not grant access to pull the contents of the Artifact.",
+    "actions": [
+      "Microsoft.App/artifacts/write",
+      "Microsoft.App/artifacts/read",
+      "Microsoft.App/artifacts/delete",
+      "Microsoft.App/artifacts/versions/read",
+      "Microsoft.App/artifacts/versions/cancel/action",
+      "Microsoft.App/artifacts/versions/enable/action",
+      "Microsoft.App/artifacts/versions/disable/action",
+      "Microsoft.App/artifacts/versions/operationStatus/read",
+      "Microsoft.Resources/deployments/*"
+    ],
+    "notActions": [],
+    "dataActions": [],
+    "notDataActions": [],
+    "_estimatedActions": 38
   },
   {
     "name": "Container Apps Artifact Data Pull",
@@ -14878,6 +14900,30 @@
     ],
     "notDataActions": [],
     "_estimatedActions": 0
+  },
+  {
+    "name": "Foundry Local Contributor",
+    "id": "9b4783a4-a2b0-49de-abac-91fa7ad9820c",
+    "description": "Manage Foundry Local control-plane resources.",
+    "actions": [
+      "Microsoft.FoundryLocal/*"
+    ],
+    "notActions": [],
+    "dataActions": [],
+    "notDataActions": [],
+    "_estimatedActions": 30
+  },
+  {
+    "name": "Foundry Local Reader",
+    "id": "0f78a79f-9839-41b4-9e57-1367c03d3fb7",
+    "description": "Read Foundry Local control-plane resources.",
+    "actions": [
+      "Microsoft.FoundryLocal/*/read"
+    ],
+    "notActions": [],
+    "dataActions": [],
+    "notDataActions": [],
+    "_estimatedActions": 10
   },
   {
     "name": "Foundry Owner",
