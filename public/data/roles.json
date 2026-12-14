@@ -9413,7 +9413,13 @@
       "Microsoft.CloudDevicePlatform/sandboxPartners/images/read",
       "Microsoft.CloudDevicePlatform/sandboxPartners/images/write",
       "Microsoft.CloudDevicePlatform/sandboxPartners/volumes/read",
-      "Microsoft.CloudDevicePlatform/sandboxPartners/volumes/write"
+      "Microsoft.CloudDevicePlatform/sandboxPartners/volumes/write",
+      "Microsoft.CloudDevicePlatform/sandboxPartners/workspaces/read",
+      "Microsoft.CloudDevicePlatform/sandboxPartners/workspaces/write",
+      "Microsoft.CloudDevicePlatform/sandboxPartners/sessions/read",
+      "Microsoft.CloudDevicePlatform/sandboxPartners/sessions/write",
+      "Microsoft.CloudDevicePlatform/sandboxPartners/artifacts/read",
+      "Microsoft.CloudDevicePlatform/sandboxPartners/artifacts/write"
     ],
     "notDataActions": [],
     "_estimatedActions": 0
@@ -13971,6 +13977,18 @@
     "dataActions": [],
     "notDataActions": [],
     "_estimatedActions": 73
+  },
+  {
+    "name": "EAndM Data User",
+    "id": "2f17ac47-730e-4810-8197-62fe6f215cdf",
+    "description": "Process health data in E&M service API",
+    "actions": [],
+    "notActions": [],
+    "dataActions": [
+      "Microsoft.HealthBot/healthBots/AIActions/EAndM/Process/Action"
+    ],
+    "notDataActions": [],
+    "_estimatedActions": 0
   },
   {
     "name": "EBM Calc Data User",
@@ -19865,6 +19883,34 @@
     "_estimatedActions": 15
   },
   {
+    "name": "Quantum Workspace Owner",
+    "id": "30b3bcf2-670a-4bdc-8669-7e0ae0c0dfda",
+    "description": "Create, read, and modify Workspace and job data. Make Workspace Data Contributor role assignments.",
+    "actions": [
+      "Microsoft.ResourceHealth/availabilityStatuses/read",
+      "Microsoft.Authorization/*/read",
+      "Microsoft.Insights/alertRules/*",
+      "Microsoft.Resources/deployments/*",
+      "Microsoft.Quantum/Workspaces/*",
+      "Microsoft.Quantum/suiteOffers/*",
+      "Microsoft.Quantum/locations/*",
+      "Microsoft.Resources/subscriptions/resourceGroups/read",
+      "Microsoft.Resources/subscriptions/resourceGroups/write",
+      "Microsoft.Resources/subscriptions/read",
+      "Microsoft.Management/managementGroups/read",
+      "Microsoft.Support/*",
+      "Microsoft.Authorization/roleAssignments/write",
+      "Microsoft.Authorization/roleAssignments/delete"
+    ],
+    "notActions": [],
+    "dataActions": [
+      "Microsoft.Quantum/Workspaces/*",
+      "Microsoft.Quantum/suiteOffers/*"
+    ],
+    "notDataActions": [],
+    "_estimatedActions": 197
+  },
+  {
     "name": "Quota Request Operator",
     "id": "0e5f05e5-9ab9-446b-b98d-1e2157c94125",
     "description": "Read and create quota requests, get quota request status, and create support tickets.",
@@ -20518,6 +20564,61 @@
     ],
     "notDataActions": [],
     "_estimatedActions": 1
+  },
+  {
+    "name": "Service Catalog Contributor Role",
+    "id": "24a4f4fe-2e18-4dbe-a77a-c0392e0cf51d",
+    "description": "Service Catalog Contributor Role to create, update, delete, and read Microsoft.Mission service catalogs and read catalog services. Does not grant access to Template Specs or other resources in the catalog managed resource group; use native Azure roles (for example, Template Spec Contributor).",
+    "actions": [
+      "Microsoft.Mission/register/action",
+      "Microsoft.Mission/Locations/OperationStatuses/read",
+      "Microsoft.Mission/Locations/OperationStatuses/write",
+      "Microsoft.Mission/Operations/read",
+      "Microsoft.Mission/serviceCatalogs/read",
+      "Microsoft.Mission/serviceCatalogs/write",
+      "Microsoft.Mission/serviceCatalogs/delete",
+      "Microsoft.Mission/catalogServices/read",
+      "Microsoft.Authorization/*/read",
+      "Microsoft.Insights/alertRules/read",
+      "Microsoft.Resources/deployments/read",
+      "Microsoft.Resources/deployments/write",
+      "Microsoft.Resources/subscriptions/read",
+      "Microsoft.Resources/subscriptions/resourceGroups/read",
+      "Microsoft.Resources/subscriptions/resourcegroups/deployments/read",
+      "Microsoft.Resources/subscriptions/operationresults/read",
+      "Microsoft.ResourceHealth/availabilityStatuses/read",
+      "Microsoft.Features/providers/features/read",
+      "Microsoft.Features/features/read"
+    ],
+    "notActions": [],
+    "dataActions": [],
+    "notDataActions": [],
+    "_estimatedActions": 28
+  },
+  {
+    "name": "Service Catalog Reader Role",
+    "id": "f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35",
+    "description": "Service Catalog Reader Role to read Microsoft.Mission service catalogs and catalog services. Does not grant access to Template Specs or other resources in the catalog managed resource group; use native Azure roles (for example, Template Spec Reader).",
+    "actions": [
+      "Microsoft.Mission/Locations/OperationStatuses/read",
+      "Microsoft.Mission/Operations/read",
+      "Microsoft.Mission/serviceCatalogs/read",
+      "Microsoft.Mission/catalogServices/read",
+      "Microsoft.Authorization/*/read",
+      "Microsoft.Insights/alertRules/read",
+      "Microsoft.Resources/deployments/read",
+      "Microsoft.Resources/subscriptions/read",
+      "Microsoft.Resources/subscriptions/resourceGroups/read",
+      "Microsoft.Resources/subscriptions/resourcegroups/deployments/read",
+      "Microsoft.Resources/subscriptions/operationresults/read",
+      "Microsoft.ResourceHealth/availabilityStatuses/read",
+      "Microsoft.Features/providers/features/read",
+      "Microsoft.Features/features/read"
+    ],
+    "notActions": [],
+    "dataActions": [],
+    "notDataActions": [],
+    "_estimatedActions": 23
   },
   {
     "name": "Service Connector Contributor",
@@ -21484,12 +21585,13 @@
       "Microsoft.App/agentSessions/read",
       "Microsoft.App/agentSessions/write",
       "Microsoft.App/agentSessions/delete",
-      "Microsoft.App/agentSessions/provision/action"
+      "Microsoft.App/agentSessions/provision/action",
+      "Microsoft.App/agentSessions/deprovision/action"
     ],
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 4
+    "_estimatedActions": 5
   },
   {
     "name": "SRE Agent Session Reader",
@@ -21719,13 +21821,14 @@
       "Microsoft.Storage/storageAccounts/storageTaskAssignments/write",
       "Microsoft.Storage/storageAccounts/storageTaskAssignments/delete",
       "Microsoft.Storage/storageAccounts/storageTaskAssignments/reports/read",
+      "Microsoft.StorageActions/storageTasks/read",
       "Microsoft.Authorization/roleAssignments/write",
       "Microsoft.Authorization/roleAssignments/delete"
     ],
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 80
+    "_estimatedActions": 81
   },
   {
     "name": "Storage Blob Data Contributor",
@@ -21789,6 +21892,19 @@
     "dataActions": [],
     "notDataActions": [],
     "_estimatedActions": 1
+  },
+  {
+    "name": "Storage Blob Metadata Reader",
+    "id": "00a52efa-d2d5-4132-af96-c9dc04ee336d",
+    "description": "Allows read access to Azure Storage blob metadata snapshots and journals in the $metadata container.",
+    "actions": [],
+    "notActions": [],
+    "dataActions": [
+      "Microsoft.Storage/storageAccounts/blobServices/metadata/snapshot/read",
+      "Microsoft.Storage/storageAccounts/blobServices/metadata/journal/read"
+    ],
+    "notDataActions": [],
+    "_estimatedActions": 0
   },
   {
     "name": "Storage Connector Contributor",

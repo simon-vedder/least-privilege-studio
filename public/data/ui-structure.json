@@ -21167,6 +21167,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Sql/servers/readerEndpoints/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Sql/servers/recommendedElasticPools/databases/read",
                     "type": "action"
                   },
@@ -21361,6 +21365,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Sql/servers/readerEndpoints/write",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Sql/servers/securityAlertPolicies/write",
                     "type": "action"
                   },
@@ -21483,6 +21491,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.Sql/servers/readerEndpoints/delete",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.Sql/servers/sqlVulnerabilityAssessments/baselines/rules/delete",
                     "type": "action"
                   },
@@ -21580,7 +21592,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 140,
+            "totalOps": 143,
             "priority": 1
           },
           {
@@ -21709,6 +21721,10 @@
                   },
                   {
                     "action": "Microsoft.Sql/servers/databases/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.Sql/servers/databases/readerEndpoints/read",
                     "type": "action"
                   },
                   {
@@ -22161,7 +22177,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 137,
+            "totalOps": 138,
             "priority": 2
           },
           {
@@ -23047,7 +23063,7 @@
       }
     ],
     "totalTypes": 32,
-    "totalOps": 1203
+    "totalOps": 1207
   },
   {
     "name": "Web + Serverless",
@@ -26972,7 +26988,7 @@
                   },
                   {
                     "action": "Microsoft.App/artifactApps/listSecrets/action",
-                    "type": "dataAction"
+                    "type": "action"
                   },
                   {
                     "action": "Microsoft.App/artifactApps/logstream/action",
@@ -27045,7 +27061,7 @@
                 "ops": [
                   {
                     "action": "Microsoft.App/artifacts/listSecrets/action",
-                    "type": "dataAction"
+                    "type": "action"
                   },
                   {
                     "action": "Microsoft.App/artifacts/versions/cancel/action",
@@ -27060,7 +27076,7 @@
                     "type": "action"
                   }
                 ],
-                "hasDataActions": true
+                "hasDataActions": false
               }
             ],
             "totalOps": 10,
@@ -27973,6 +27989,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.App/sandboxGroups/instancePools/read",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.App/sandboxGroups/read",
                     "type": "action"
                   },
@@ -28067,6 +28087,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.App/sandboxGroups/instancePools/write",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.App/sandboxGroups/sandboxes/batch/write",
                     "type": "dataAction"
                   },
@@ -28087,10 +28111,6 @@
                     "type": "dataAction"
                   },
                   {
-                    "action": "Microsoft.App/sandboxGroups/sandboxes/pod-volumes/write",
-                    "type": "dataAction"
-                  },
-                  {
                     "action": "Microsoft.App/sandboxGroups/sandboxes/podVolumes/write",
                     "type": "dataAction"
                   },
@@ -28108,6 +28128,10 @@
                   },
                   {
                     "action": "Microsoft.App/sandboxGroups/secrets/write",
+                    "type": "dataAction"
+                  },
+                  {
+                    "action": "Microsoft.App/sandboxGroups/snapshots/write",
                     "type": "dataAction"
                   },
                   {
@@ -28165,6 +28189,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.App/sandboxGroups/instancePools/delete",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.App/sandboxGroups/sandboxes/delete",
                     "type": "dataAction"
                   },
@@ -28202,6 +28230,10 @@
               {
                 "label": "Action",
                 "ops": [
+                  {
+                    "action": "Microsoft.App/sandboxGroups/instancePools/instances/recycle/action",
+                    "type": "dataAction"
+                  },
                   {
                     "action": "Microsoft.App/sandboxGroups/sandboxes/commit/action",
                     "type": "dataAction"
@@ -28262,7 +28294,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 74,
+            "totalOps": 78,
             "priority": 999
           },
           {
@@ -32196,7 +32228,7 @@
       }
     ],
     "totalTypes": 73,
-    "totalOps": 1809
+    "totalOps": 1813
   },
   {
     "name": "Containers",
@@ -32900,19 +32932,9 @@
                   }
                 ],
                 "hasDataActions": false
-              },
-              {
-                "label": "Action",
-                "ops": [
-                  {
-                    "action": "Microsoft.ContainerRegistry/deletedWorkflowFactories/purge/action",
-                    "type": "action"
-                  }
-                ],
-                "hasDataActions": false
               }
             ],
-            "totalOps": 2,
+            "totalOps": 1,
             "priority": 999
           },
           {
@@ -41230,7 +41252,7 @@
       }
     ],
     "totalTypes": 30,
-    "totalOps": 2048
+    "totalOps": 2047
   },
   {
     "name": "Security",
@@ -52986,6 +53008,10 @@
                     "type": "dataAction"
                   },
                   {
+                    "action": "Microsoft.CognitiveServices/accounts/SpeechServices/voicelive/live/action",
+                    "type": "dataAction"
+                  },
+                  {
                     "action": "Microsoft.CognitiveServices/accounts/SpeechServices/voicelive/realtime/action",
                     "type": "dataAction"
                   },
@@ -53153,7 +53179,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 1689,
+            "totalOps": 1690,
             "priority": 1
           },
           {
@@ -55136,7 +55162,7 @@
       }
     ],
     "totalTypes": 19,
-    "totalOps": 2120
+    "totalOps": 2121
   },
   {
     "name": "Monitor",
@@ -61776,6 +61802,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.OperationalInsights/workspaces/query/NeuroShieldFindings/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.OperationalInsights/workspaces/query/NginxUpstreamUpdateLogs/read",
                     "type": "action"
                   },
@@ -62428,6 +62458,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.OperationalInsights/workspaces/query/SyntheticMediaDetectionEvents/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.OperationalInsights/workspaces/query/Syslog/read",
                     "type": "action"
                   },
@@ -63073,7 +63107,7 @@
                 "hasDataActions": true
               }
             ],
-            "totalOps": 1042,
+            "totalOps": 1044,
             "priority": 1
           },
           {
@@ -63218,7 +63252,7 @@
       }
     ],
     "totalTypes": 64,
-    "totalOps": 1636
+    "totalOps": 1638
   },
   {
     "name": "Management + Governance",
@@ -78806,6 +78840,10 @@
                     "type": "action"
                   },
                   {
+                    "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/fetchRecoveryPointsOperationResults/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/operationsStatus/read",
                     "type": "action"
                   },
@@ -78871,6 +78909,10 @@
                   },
                   {
                     "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/backupProtectionIntent/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/fetchRecoveryPointsOperationResults/read",
                     "type": "action"
                   },
                   {
@@ -79160,6 +79202,10 @@
                 "label": "Action",
                 "ops": [
                   {
+                    "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/fetchRecoveryPoints/action",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/getRecoveryPoints/action",
                     "type": "action"
                   },
@@ -79193,6 +79239,10 @@
                   },
                   {
                     "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappingStatus/action",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/fetchRecoveryPoints/action",
                     "type": "action"
                   },
                   {
@@ -79303,14 +79353,14 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 120,
+            "totalOps": 124,
             "priority": 999
           }
         ]
       }
     ],
     "totalTypes": 5,
-    "totalOps": 285
+    "totalOps": 289
   },
   {
     "name": "Migration",
@@ -104098,6 +104148,63 @@
         ]
       },
       {
+        "namespace": "Microsoft.FoundryLocal",
+        "displayName": "FoundryLocal",
+        "types": [
+          {
+            "key": "modelsServices",
+            "name": "models Services",
+            "provider": "Microsoft.FoundryLocal",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/modelsServices/modelDeployments/read",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.FoundryLocal/modelsServices/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Write",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/modelsServices/modelDeployments/write",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.FoundryLocal/modelsServices/write",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              },
+              {
+                "label": "Delete",
+                "ops": [
+                  {
+                    "action": "Microsoft.FoundryLocal/modelsServices/delete",
+                    "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.FoundryLocal/modelsServices/modelDeployments/delete",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 6,
+            "priority": 999
+          }
+        ]
+      },
+      {
         "namespace": "Microsoft.GCPConnector",
         "displayName": "GCPConnector",
         "types": [
@@ -106252,6 +106359,25 @@
             "priority": 999
           },
           {
+            "key": "providerPermissions",
+            "name": "provider Permissions",
+            "provider": "Microsoft.HybridConnectivity",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.HybridConnectivity/providerPermissions/read",
+                    "type": "action"
+                  }
+                ],
+                "hasDataActions": false
+              }
+            ],
+            "totalOps": 1,
+            "priority": 999
+          },
+          {
             "key": "publicCloudConnectors",
             "name": "public Cloud Connectors",
             "provider": "Microsoft.HybridConnectivity",
@@ -106913,8 +107039,16 @@
                 "label": "Read",
                 "ops": [
                   {
+                    "action": "Microsoft.InfinityDB/accounts/availableRegions/read",
+                    "type": "action"
+                  },
+                  {
                     "action": "Microsoft.InfinityDB/accounts/databases/read",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.InfinityDB/accounts/databases/tables/read",
+                    "type": "dataAction"
                   },
                   {
                     "action": "Microsoft.InfinityDB/accounts/integrations/read",
@@ -106937,11 +107071,15 @@
                     "type": "action"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               },
               {
                 "label": "Write",
                 "ops": [
+                  {
+                    "action": "Microsoft.InfinityDB/accounts/databases/tables/write",
+                    "type": "dataAction"
+                  },
                   {
                     "action": "Microsoft.InfinityDB/accounts/databases/write",
                     "type": "action"
@@ -106967,7 +107105,7 @@
                     "type": "action"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               },
               {
                 "label": "Delete",
@@ -106975,6 +107113,10 @@
                   {
                     "action": "Microsoft.InfinityDB/accounts/databases/delete",
                     "type": "action"
+                  },
+                  {
+                    "action": "Microsoft.InfinityDB/accounts/databases/tables/delete",
+                    "type": "dataAction"
                   },
                   {
                     "action": "Microsoft.InfinityDB/accounts/delete",
@@ -106997,7 +107139,7 @@
                     "type": "action"
                   }
                 ],
-                "hasDataActions": false
+                "hasDataActions": true
               },
               {
                 "label": "Action",
@@ -107026,7 +107168,7 @@
                 "hasDataActions": false
               }
             ],
-            "totalOps": 23,
+            "totalOps": 27,
             "priority": 999
           },
           {
@@ -119941,6 +120083,35 @@
         "displayName": "StorageDiscovery",
         "types": [
           {
+            "key": "insights",
+            "name": "insights",
+            "provider": "Microsoft.StorageDiscovery",
+            "actions": [
+              {
+                "label": "Read",
+                "ops": [
+                  {
+                    "action": "Microsoft.StorageDiscovery/insights/read",
+                    "type": "dataAction"
+                  }
+                ],
+                "hasDataActions": true
+              },
+              {
+                "label": "Action",
+                "ops": [
+                  {
+                    "action": "Microsoft.StorageDiscovery/insights/collect/action",
+                    "type": "dataAction"
+                  }
+                ],
+                "hasDataActions": true
+              }
+            ],
+            "totalOps": 2,
+            "priority": 999
+          },
+          {
             "key": "storageDiscoveryWorkspaces",
             "name": "storage Discovery Workspaces",
             "provider": "Microsoft.StorageDiscovery",
@@ -122468,7 +122639,7 @@
         ]
       }
     ],
-    "totalTypes": 752,
-    "totalOps": 4984
+    "totalTypes": 755,
+    "totalOps": 4997
   }
 ]

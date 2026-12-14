@@ -4248,6 +4248,22 @@
     "description": "Create or update an ingress label in a sandbox group"
   },
   {
+    "action": "Microsoft.App/sandboxGroups/instancePools/delete",
+    "description": "Delete an instance pool"
+  },
+  {
+    "action": "Microsoft.App/sandboxGroups/instancePools/instances/recycle/action",
+    "description": "Recycle an orchestrator instance assigned to an instance pool"
+  },
+  {
+    "action": "Microsoft.App/sandboxGroups/instancePools/read",
+    "description": "Get an instance pool"
+  },
+  {
+    "action": "Microsoft.App/sandboxGroups/instancePools/write",
+    "description": "Create or update instance pool desired configuration"
+  },
+  {
     "action": "Microsoft.App/sandboxGroups/read",
     "description": "Get a sandbox group resource"
   },
@@ -4328,10 +4344,6 @@
     "description": "Stream logs from a running sandbox"
   },
   {
-    "action": "Microsoft.App/sandboxGroups/sandboxes/pod-volumes/write",
-    "description": "Add pod volume mounts to a running sandbox"
-  },
-  {
     "action": "Microsoft.App/sandboxGroups/sandboxes/podVolumes/write",
     "description": "Add pod volume mounts to a running sandbox"
   },
@@ -4410,6 +4422,10 @@
   {
     "action": "Microsoft.App/sandboxGroups/snapshots/read",
     "description": "List snapshots in a sandbox group"
+  },
+  {
+    "action": "Microsoft.App/sandboxGroups/snapshots/write",
+    "description": "Update the auto-deletion lifecycle of a snapshot in a sandbox group"
   },
   {
     "action": "Microsoft.App/sandboxGroups/vnetConnections/delete",
@@ -19588,6 +19604,10 @@
     "description": "Returns the language models and TTS voices available in this Voice Live deployment."
   },
   {
+    "action": "Microsoft.CognitiveServices/accounts/SpeechServices/voicelive/live/action",
+    "description": "Create a GPT Live session connection to the voice live api over WebSocket."
+  },
+  {
     "action": "Microsoft.CognitiveServices/accounts/SpeechServices/voicelive/realtime/action",
     "description": "Create a realtime connection to the voice live agent api"
   },
@@ -23056,12 +23076,8 @@
     "description": "Checks whether the container registry name is available for use."
   },
   {
-    "action": "Microsoft.ContainerRegistry/deletedWorkflowFactories/purge/action",
-    "description": "Permanently purges a soft-deleted workflow factory and all its child resources."
-  },
-  {
     "action": "Microsoft.ContainerRegistry/deletedWorkflowFactories/read",
-    "description": "Gets the properties of a soft-deleted workflow factory or lists all soft-deleted workflow factories in the specified subscription."
+    "description": "Lists all soft-deleted workflow factories in the specified subscription."
   },
   {
     "action": "Microsoft.ContainerRegistry/registries/agentpools/delete",
@@ -40772,6 +40788,30 @@
     "description": "write fluidRelayServers"
   },
   {
+    "action": "Microsoft.FoundryLocal/modelsServices/delete",
+    "description": "Delete a ModelsService"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelsServices/modelDeployments/delete",
+    "description": "Delete a ModelDeployment"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelsServices/modelDeployments/read",
+    "description": "List ModelDeployment resources by ModelsService"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelsServices/modelDeployments/write",
+    "description": "Create a ModelDeployment"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelsServices/read",
+    "description": "List ModelsService resources by subscription ID"
+  },
+  {
+    "action": "Microsoft.FoundryLocal/modelsServices/write",
+    "description": "Create a ModelsService"
+  },
+  {
     "action": "Microsoft.GCPConnector/providerPermissions/read",
     "description": "read providerPermissions"
   },
@@ -41993,7 +42033,7 @@
   },
   {
     "action": "Microsoft.HorizonDb/clusters/administrators/write",
-    "description": "Creates or updates an EntraID administrator for the specified HorizonDb cluster."
+    "description": "Creates or updates a Microsoft Entra administrator for the specified HorizonDb cluster. An explicit tenantId must match the cluster's configured Microsoft Entra tenant; cross-tenant administrators are not supported. If tenantId is omitted, the configured cluster tenant is used. Requests are rejected when the enabled cluster has no non-empty tenant configured."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/authentications/read",
@@ -42029,7 +42069,7 @@
   },
   {
     "action": "Microsoft.HorizonDb/clusters/microsoftEntraAdministrators/write",
-    "description": "Creates or updates an EntraID administrator for the specified HorizonDb cluster."
+    "description": "Creates or updates a Microsoft Entra administrator for the specified HorizonDb cluster. An explicit tenantId must match the cluster's configured Microsoft Entra tenant; cross-tenant administrators are not supported. If tenantId is omitted, the configured cluster tenant is used. Requests are rejected when the enabled cluster has no non-empty tenant configured."
   },
   {
     "action": "Microsoft.HorizonDb/clusters/pools/delete",
@@ -42401,63 +42441,67 @@
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/listCredentials/action",
-    "description": "List the endpoint access credentials to the resource."
+    "description": "Gets the endpoint access credentials to the resource."
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/listIngressGatewayCredentials/action",
-    "description": "List the ingress gateway access credentials to the resource."
+    "description": "Gets the ingress gateway endpoint credentials "
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/listManagedProxyDetails/action",
-    "description": "List the managed proxy details to the resource."
+    "description": "Fetches the managed proxy details "
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/read",
-    "description": "Get or list of endpoints to the target resource."
+    "description": "Gets the endpoint to the resource."
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/serviceConfigurations/delete",
-    "description": "Deletes the serviceConfigurations access to the endpoints resource."
+    "description": "Deletes the service details to the target resource."
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/serviceConfigurations/read",
-    "description": "Get or list of serviceConfigurations to the endpoints resource."
+    "description": "Gets the details about the service to the resource."
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/serviceConfigurations/write",
-    "description": "Create or update the serviceConfigurations to the endpoints resource."
+    "description": "Update the service details in the service configurations of the target resource."
   },
   {
     "action": "Microsoft.HybridConnectivity/endpoints/write",
-    "description": "Create or update the endpoint to the target resource."
+    "description": "Update the endpoint to the target resource."
+  },
+  {
+    "action": "Microsoft.HybridConnectivity/providerPermissions/read",
+    "description": "read providerPermissions"
   },
   {
     "action": "Microsoft.HybridConnectivity/publicCloudConnectors/delete",
-    "description": "Deletes the public cloud connectors resource."
+    "description": "Delete a PublicCloudConnector"
   },
   {
     "action": "Microsoft.HybridConnectivity/publicCloudConnectors/read",
-    "description": "Gets the public cloud connectors."
+    "description": "Get a PublicCloudConnector"
   },
   {
     "action": "Microsoft.HybridConnectivity/publicCloudConnectors/testPermissions/action",
-    "description": "Tests the permissions of solution configurations under public cloud connector."
+    "description": "A long-running resource action."
   },
   {
     "action": "Microsoft.HybridConnectivity/publicCloudConnectors/write",
-    "description": "Update the public cloud connectors resource."
+    "description": "Update a PublicCloudConnector"
   },
   {
     "action": "Microsoft.HybridConnectivity/solutionConfigurations/delete",
-    "description": "Deletes the solution configuration with provided solution name."
+    "description": "Delete a SolutionConfiguration"
   },
   {
     "action": "Microsoft.HybridConnectivity/solutionConfigurations/inventory/read",
-    "description": "Retrieve a list of inventory by solution name."
+    "description": "Get a InventoryResource"
   },
   {
     "action": "Microsoft.HybridConnectivity/solutionConfigurations/read",
-    "description": "Retrieve the solution configuration identified by solution name."
+    "description": "Get a SolutionConfiguration"
   },
   {
     "action": "Microsoft.HybridConnectivity/solutionConfigurations/syncNow/action",
@@ -42465,11 +42509,11 @@
   },
   {
     "action": "Microsoft.HybridConnectivity/solutionConfigurations/write",
-    "description": "Updates the solution configuration for solution name."
+    "description": "Update a SolutionConfiguration"
   },
   {
     "action": "Microsoft.HybridConnectivity/solutionTypes/read",
-    "description": "Retrieve the solution type by provided solution type."
+    "description": "Get a SolutionTypeResource"
   },
   {
     "action": "Microsoft.HybridContainerService/kubernetesVersions/delete",
@@ -43120,6 +43164,10 @@
     "description": "Creates or updates an inference service."
   },
   {
+    "action": "Microsoft.InfinityDB/accounts/availableRegions/read",
+    "description": "Get a AccountAvailableRegion"
+  },
+  {
     "action": "Microsoft.InfinityDB/accounts/databases/delete",
     "description": "Delete a Database"
   },
@@ -43129,7 +43177,19 @@
   },
   {
     "action": "Microsoft.InfinityDB/accounts/databases/read",
-    "description": "List Database resources by Account"
+    "description": "Query user data and inspect query-result metadata within the authorized database scope. Table and index definitions require the table read permission."
+  },
+  {
+    "action": "Microsoft.InfinityDB/accounts/databases/tables/delete",
+    "description": "Drop user tables and indexes within the authorized database scope. Does not grant database lifecycle, credential, or access administration."
+  },
+  {
+    "action": "Microsoft.InfinityDB/accounts/databases/tables/read",
+    "description": "Inspect non-sensitive user table and index definitions within the authorized database scope. Does not grant user data queries or mutations, schema changes, credentials, or access administration."
+  },
+  {
+    "action": "Microsoft.InfinityDB/accounts/databases/tables/write",
+    "description": "Create or alter user tables and indexes within the authorized database scope. Drops require the table delete permission. Does not grant row queries or mutations, database lifecycle, credential, or access administration."
   },
   {
     "action": "Microsoft.InfinityDB/accounts/databases/updatePrimaryRegion/action",
@@ -43137,7 +43197,7 @@
   },
   {
     "action": "Microsoft.InfinityDB/accounts/databases/write",
-    "description": "Create a Database"
+    "description": "Create, update, and delete user data within the authorized database scope. Does not grant schema, database lifecycle, credential, or access administration."
   },
   {
     "action": "Microsoft.InfinityDB/accounts/delete",
@@ -43149,7 +43209,7 @@
   },
   {
     "action": "Microsoft.InfinityDB/accounts/integrationTypes/read",
-    "description": "List IntegrationType resources by Account"
+    "description": "Get a IntegrationType"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/integrationTypes/write",
@@ -43169,11 +43229,11 @@
   },
   {
     "action": "Microsoft.InfinityDB/accounts/integrations/read",
-    "description": "List Integration resources by Account"
+    "description": "Get a Integration"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/integrations/write",
-    "description": "Create a Integration"
+    "description": "Update a Integration"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/presetTypes/delete",
@@ -43181,7 +43241,7 @@
   },
   {
     "action": "Microsoft.InfinityDB/accounts/presetTypes/read",
-    "description": "List PresetType resources by Account"
+    "description": "Get a PresetType"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/presetTypes/write",
@@ -43197,19 +43257,19 @@
   },
   {
     "action": "Microsoft.InfinityDB/accounts/presets/read",
-    "description": "List Preset resources by Account"
+    "description": "Get a Preset"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/presets/write",
-    "description": "Create a Preset"
+    "description": "Update a Preset"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/read",
-    "description": "List Account resources by subscription ID"
+    "description": "Get a Account"
   },
   {
     "action": "Microsoft.InfinityDB/accounts/write",
-    "description": "Create a Account"
+    "description": "Update a Account"
   },
   {
     "action": "Microsoft.InfinityDB/providerPermissions/read",
@@ -43217,7 +43277,7 @@
   },
   {
     "action": "Microsoft.InfinityDB/regions/read",
-    "description": "List AvailableRegion resources by subscription"
+    "description": "Get a AvailableRegion"
   },
   {
     "action": "Microsoft.Insights/ActionGroups/Delete",
@@ -50201,7 +50261,7 @@
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/migrate/action",
-    "description": "Move this fabric's management plane from the Azure-hosted operator to the operator on its associated on-prem cluster, using the custom location specified in the request body. Requires the Fabric to already carry its cluster association (`clusterResourceId`) and to be cloud-hosted (`managementPlaneLocation` absent or `Cloud`). Long-running: the operation records the intent, and completes once the cloud operator has released the Fabric (its host-access ownership is torn down and no further cloud-side mutation will occur), not when the on-prem operator has taken it over -- poll `managementPlaneLocation` for `OnPrem` and `managementPlaneTransition` for the hand-off's progress and any hold. While the hand-off is in flight, PUT, PATCH, DELETE, and mutating actions are refused with `FabricTransitioning`. Idempotent: invoking it on a Fabric whose hand-off is already in flight returns the in-flight operation's outcome. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`."
+    "description": "Move this fabric's management plane from the Azure-hosted operator to the operator on its associated on-prem cluster. The request body names the Network Cloud cluster (`clusterResourceId`) and the custom location (`customLocationId`) that host the on-prem plane; `customLocationId` must match the Fabric's existing custom-location association. Requires the Fabric to already carry its on-prem association (`clusterResourceId` + `customLocationId`) and to be cloud-hosted (`managementPlaneLocation` absent or `Cloud`). Long-running: the operation records the intent, and completes once the cloud operator has released the Fabric (its host-access ownership is torn down and no further cloud-side mutation will occur), not when the on-prem operator has taken it over -- poll `managementPlaneLocation` for `OnPrem` and `managementPlaneTransition` for the hand-off's progress and any hold. While the hand-off is in flight, PUT, PATCH, DELETE, and mutating actions are refused with `FabricTransitioning`. Idempotent: invoking it on a Fabric whose hand-off is already in flight returns the in-flight operation's outcome. Consumes the Fabric resource Azure Resource Manager single-flight slot; concurrent invocations on the same Fabric return 409 until terminal `provisioningState`."
   },
   {
     "action": "Microsoft.ManagedNetworkFabric/fabrics/previewFabricVersionChange/action",
@@ -62964,6 +63024,10 @@
     "description": "Read data from the NetworkSessions table"
   },
   {
+    "action": "Microsoft.OperationalInsights/workspaces/query/NeuroShieldFindings/read",
+    "description": "Read data from the NeuroShieldFindings table"
+  },
+  {
     "action": "Microsoft.OperationalInsights/workspaces/query/NginxUpstreamUpdateLogs/read",
     "description": "Read data from the NginxUpstreamUpdateLogs table"
   },
@@ -63542,6 +63606,10 @@
   {
     "action": "Microsoft.OperationalInsights/workspaces/query/SynapseSqlPoolWaits/read",
     "description": "Read data from the SynapseSqlPoolWaits table"
+  },
+  {
+    "action": "Microsoft.OperationalInsights/workspaces/query/SyntheticMediaDetectionEvents/read",
+    "description": "Read data from the SyntheticMediaDetectionEvents table"
   },
   {
     "action": "Microsoft.OperationalInsights/workspaces/query/Syslog/read",
@@ -64833,15 +64901,15 @@
   },
   {
     "action": "Microsoft.ProfessionalService/resources/delete",
-    "description": "Delete a Professional Service Resource"
+    "description": "Delete any Professional Service resource"
   },
   {
     "action": "Microsoft.ProfessionalService/resources/read",
-    "description": "Get a Professional Service resource"
+    "description": "Get any Professional Service resource"
   },
   {
     "action": "Microsoft.ProfessionalService/resources/write",
-    "description": "Create or Update a Professional Service resource"
+    "description": "Create any Professional Service resource"
   },
   {
     "action": "Microsoft.ProgramEnrollment/eduEnrollments/delete",
@@ -65200,6 +65268,14 @@
     "description": "Retrieves the status of the cross-tenant vault mapping."
   },
   {
+    "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/fetchRecoveryPoints/action",
+    "description": "Returns a list of all recovery points from the cross-tenant mapped vault."
+  },
+  {
+    "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/fetchRecoveryPointsOperationResults/read",
+    "description": "Retrieves bulk restore operation result from the cross-tenant mapped vault."
+  },
+  {
     "action": "Microsoft.RecoveryServices/Vaults/backupCrossTenantVaultMappings/backupFabrics/getRecoveryPoints/action",
     "description": "Returns a list of all recovery points from the cross-tenant mapped vault."
   },
@@ -65314,6 +65390,14 @@
   {
     "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/backupProtectionIntent/write",
     "description": "Create a backup Protection Intent"
+  },
+  {
+    "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/fetchRecoveryPoints/action",
+    "description": "Get Recovery Points for Protected Items."
+  },
+  {
+    "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/fetchRecoveryPointsOperationResults/read",
+    "description": "Gets Result of Operation Performed on Protected Items."
   },
   {
     "action": "Microsoft.RecoveryServices/Vaults/backupFabrics/getRPExtendedInfo/action",
@@ -66793,7 +66877,7 @@
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/exportApplicationsWorkbook/action",
-    "description": "Exports move applications and all of their members to an XLSX workbook in Blob Storage.\nThe optional JSON body contains an OData filter. Admission returns an empty 202 with polling\nheaders; fileName, rowCount, exceedsImportLimit, and expiresOn are available only in the\nterminal operation output. Exchange the completed fileName using the shared getDownloadUri\naction to download workbook bytes from Blob Storage. The optional OData filter\nuses the same allow-list as `MoveApplications.listByParent`: `applicationType`,\n`discoveryRunId`, and `status`. Unsupported expressions are rejected with 400 InvalidFilter.\nRequests above the limit of 10 live staged export files are rejected with 429\nTooManyStagedFiles until an existing file expires. Errors use the standard ARM ErrorResponse;\nthrottled responses include Retry-After."
+    "description": "Exports move applications and all of their members to an XLSX workbook in Blob Storage.\nThe optional JSON body contains an OData filter. Admission returns an empty 202 with polling\nheaders; fileName, rowCount, exceedsImportLimit, and expiresOn are available only in the\nterminal operation status under `properties`. Exchange the completed fileName using the\nshared getDownloadUri action to download workbook bytes from Blob Storage. The optional OData\nfilter uses the same allow-list as `MoveApplications.listByParent`: `applicationType`,\n`discoveryRunId`, and `status`. Unsupported expressions are rejected with 400 InvalidFilter.\nRequests above the limit of 10 live staged export files are rejected with 429\nTooManyStagedFiles until an existing file expires. Errors use the standard ARM ErrorResponse;\nthrottled responses include Retry-After."
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/getCsvDownloadUri/action",
@@ -66857,7 +66941,7 @@
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/exportMovePlan/action",
-    "description": "Exports the batch's move plan as a four-sheet XLSX workbook (Summary, Validations, Resources,\nAppendix). Always asynchronous: the service returns 202 Accepted with polling headers and an\nempty body; the terminal operation status carries `output.{ fileName, expiresOn }` (modeled as\nthe final 200 response). The workbook is downloaded by exchanging `fileName` via\n`getDownloadUri`. Rejected with 409 when no plan exists yet for the batch, and with 413 when\nthe plan exceeds the maximum exportable size."
+    "description": "Exports the batch's move plan as a four-sheet XLSX workbook (Summary, Validations, Resources,\nAppendix). Always asynchronous: the service returns 202 Accepted with polling headers and an\nempty body; the terminal operation status carries `properties.{ fileName, expiresOn }`\n(modeled as the final 200 response). The workbook is downloaded by exchanging `fileName` via\n`getDownloadUri`. Rejected with 409 when no plan exists yet for the batch, and with 413 when\nthe plan exceeds the maximum exportable size."
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/exportMovePlanCsv/action",
@@ -66869,7 +66953,7 @@
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/delete",
-    "description": "Deletes a move action."
+    "description": "Deletes a Manual or Script action. Individual MoveResource deletion is rejected with\n400 MoveResourceTypeBlocked because those actions are generated by the service."
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/read",
@@ -66877,7 +66961,7 @@
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/moveActions/write",
-    "description": "Creates or updates a move action."
+    "description": "Creates or replaces a Manual or Script action. MoveResource actions are service-generated\nand cannot be created or replaced by users (400 MoveResourceTypeBlocked)."
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/prepare/action",
@@ -66893,7 +66977,7 @@
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/moveBatches/write",
-    "description": "Creates or updates a move batch."
+    "description": "Creates or updates a move batch. `moveBatchStatus` is service-owned on PUT:\na supplied status differing from the stored status returns 400 `InvalidField`.\nOmission or an identical status preserves replacement behavior; replacing a\n`Finalized` batch returns 409 `InvalidBatchState`. Use PATCH for status changes."
   },
   {
     "action": "Microsoft.ResourceMover/moveProjects/read",
@@ -71788,6 +71872,10 @@
     "description": "Return the list of databases or gets the properties for the specified database."
   },
   {
+    "action": "Microsoft.Sql/servers/databases/readerEndpoints/read",
+    "description": "Returns the list of reader endpoints under a server or gets the properties for the specified reader endpoint"
+  },
+  {
     "action": "Microsoft.Sql/servers/databases/recommendedSensitivityLabels/read",
     "description": "List the recommended sensitivity labels for a given database"
   },
@@ -72502,6 +72590,18 @@
   {
     "action": "Microsoft.Sql/servers/read",
     "description": "Return the list of servers or gets the properties for the specified server."
+  },
+  {
+    "action": "Microsoft.Sql/servers/readerEndpoints/delete",
+    "description": "Deletes an existing reader endpoint."
+  },
+  {
+    "action": "Microsoft.Sql/servers/readerEndpoints/read",
+    "description": "Returns the list of reader endpoints under a server or gets the properties for the specified reader endpoint"
+  },
+  {
+    "action": "Microsoft.Sql/servers/readerEndpoints/write",
+    "description": "Creates a reader endpoint with the specified parameters or updates the properties or tags for the specified reader endpoint."
   },
   {
     "action": "Microsoft.Sql/servers/recommendedElasticPools/databases/read",
@@ -73754,6 +73854,14 @@
   {
     "action": "Microsoft.StorageCache/usageModels/read",
     "description": "Lists available usage models for NFS storage targets in this cache"
+  },
+  {
+    "action": "Microsoft.StorageDiscovery/insights/collect/action",
+    "description": "Collect Storage Discovery insights from the assigned scope."
+  },
+  {
+    "action": "Microsoft.StorageDiscovery/insights/read",
+    "description": "Read Storage Discovery insights from a workspace."
   },
   {
     "action": "Microsoft.StorageDiscovery/storageDiscoveryWorkspaces/delete",
