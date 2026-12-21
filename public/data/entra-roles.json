@@ -781,6 +781,9 @@
       "microsoft.directory/devices/delete",
       "microsoft.directory/devices/disable",
       "microsoft.directory/devices/enable",
+      "microsoft.directory/devices/extensionAttributeSet1/update",
+      "microsoft.directory/devices/extensionAttributeSet2/update",
+      "microsoft.directory/devices/extensionAttributeSet3/update",
       "microsoft.directory/devices/permissions/update",
       "microsoft.directory/deviceTemplates/owners/read",
       "microsoft.directory/deviceTemplates/owners/update",
@@ -790,7 +793,7 @@
     "notActions": [],
     "dataActions": [],
     "notDataActions": [],
-    "_estimatedActions": 39
+    "_estimatedActions": 42
   },
   {
     "name": "Compliance Administrator",
